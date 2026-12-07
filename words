@@ -9,6 +9,7 @@
     [
      {
       "en": "pipe",
+      "ipa": "/paɪp/",
       "answers": [
        "труба",
        "трубка"
@@ -16,6 +17,7 @@
      },
      {
       "en": "faucet",
+      "ipa": "/ˈfɔːsɪt/",
       "answers": [
        "кран",
        "смеситель"
@@ -23,6 +25,7 @@
      },
      {
       "en": "wrench",
+      "ipa": "/rɛntʃ/",
       "answers": [
        "ключ",
        "гаечный ключ"
@@ -30,6 +33,7 @@
      },
      {
       "en": "leak",
+      "ipa": "/liːk/",
       "answers": [
        "протечка",
        "утечка",
@@ -38,6 +42,7 @@
      },
      {
       "en": "drain",
+      "ipa": "/dreɪn/",
       "answers": [
        "слив",
        "сток"
@@ -45,6 +50,7 @@
      },
      {
       "en": "sink",
+      "ipa": "/sɪŋk/",
       "answers": [
        "раковина",
        "мойка"
@@ -52,6 +58,7 @@
      },
      {
       "en": "toilet",
+      "ipa": "/ˈtɔɪlɪt/",
       "answers": [
        "унитаз",
        "туалет"
@@ -59,18 +66,21 @@
      },
      {
       "en": "bathtub",
+      "ipa": "/ˈbæθˌtʌb/",
       "answers": [
        "ванна"
       ]
      },
      {
       "en": "shower",
+      "ipa": "/ˈʃaʊər/",
       "answers": [
        "душ"
       ]
      },
      {
       "en": "valve",
+      "ipa": "/vælv/",
       "answers": [
        "клапан",
        "вентиль"
@@ -80,12 +90,14 @@
     [
      {
       "en": "gasket",
+      "ipa": "/ˈɡæskɪt/",
       "answers": [
        "прокладка"
       ]
      },
      {
       "en": "washer",
+      "ipa": "/ˈwɑːʃər/",
       "answers": [
        "шайба",
        "прокладка"
@@ -93,6 +105,7 @@
      },
      {
       "en": "seal",
+      "ipa": "/siːl/",
       "answers": [
        "уплотнитель",
        "уплотнение"
@@ -100,12 +113,14 @@
      },
      {
       "en": "fitting",
+      "ipa": "/ˈfɪtɪŋ/",
       "answers": [
        "фитинг"
       ]
      },
      {
       "en": "elbow",
+      "ipa": "/ˈɛlboʊ/",
       "answers": [
        "колено",
        "угольник",
@@ -114,30 +129,35 @@
      },
      {
       "en": "coupling",
+      "ipa": "/ˈkʌplɪŋ/",
       "answers": [
        "муфта"
       ]
      },
      {
       "en": "thread",
+      "ipa": "/θrɛd/",
       "answers": [
        "резьба"
       ]
      },
      {
       "en": "nut",
+      "ipa": "/nʌt/",
       "answers": [
        "гайка"
       ]
      },
      {
       "en": "bolt",
+      "ipa": "/boʊlt/",
       "answers": [
        "болт"
       ]
      },
      {
       "en": "clog",
+      "ipa": "/klɑːɡ/",
       "answers": [
        "засор"
       ]
@@ -146,60 +166,70 @@
     [
      {
       "en": "plunger",
+      "ipa": "/ˈplʌndʒər/",
       "answers": [
        "вантуз"
       ]
      },
      {
       "en": "sewer",
+      "ipa": "/ˈsuːər/",
       "answers": [
        "канализация"
       ]
      },
      {
       "en": "pressure",
+      "ipa": "/ˈprɛʃər/",
       "answers": [
        "давление"
       ]
      },
      {
       "en": "hose",
+      "ipa": "/hoʊz/",
       "answers": [
        "шланг"
       ]
      },
      {
       "en": "pump",
+      "ipa": "/pʌmp/",
       "answers": [
        "насос"
       ]
      },
      {
       "en": "boiler",
+      "ipa": "/ˈbɔɪlər/",
       "answers": [
        "котел"
       ]
      },
      {
       "en": "radiator",
+      "ipa": "/ˈreɪdieɪtər/",
       "answers": [
        "радиатор"
       ]
      },
      {
       "en": "thermostat",
+      "ipa": "/ˈθɜːrməstæt/",
       "answers": [
        "термостат"
       ]
      },
      {
       "en": "sealant",
+      "ipa": "/ˈsiːlənt/",
       "answers": [
        "герметик"
       ]
      },
      {
       "en": "trap",
+      "ipa": "/træp/",
       "answers": [
        "сифон",
        "гидрозатвор"
@@ -209,6 +239,7 @@
     [
      {
       "en": "water heater",
+      "ipa": "/ˈwɔːtər ˈhiːtər/",
       "answers": [
        "водонагреватель",
        "бойлер"
@@ -216,6 +247,7 @@
      },
      {
       "en": "water meter",
+      "ipa": "/ˈwɔːtər ˈmiːtər/",
       "answers": [
        "счетчик воды",
        "водосчетчик"
@@ -223,6 +255,7 @@
      },
      {
       "en": "shutoff valve",
+      "ipa": "/ˈʃʌtɔːf vælv/",
       "answers": [
        "запорный клапан",
        "запорный вентиль",
@@ -231,6 +264,7 @@
      },
      {
       "en": "pipe wrench",
+      "ipa": "/paɪp rɛntʃ/",
       "answers": [
        "трубный ключ",
        "газовый ключ"
@@ -238,6 +272,7 @@
      },
      {
       "en": "drain snake",
+      "ipa": "/dreɪn sneɪk/",
       "answers": [
        "сантехнический трос",
        "трос"
@@ -245,12 +280,14 @@
      },
      {
       "en": "septic tank",
+      "ipa": "/ˈsɛptɪk tæŋk/",
       "answers": [
        "септик"
       ]
      },
      {
       "en": "solder",
+      "ipa": "/ˈsɑːdər/",
       "answers": [
        "припой",
        "паять"
@@ -258,18 +295,21 @@
      },
      {
       "en": "flux",
+      "ipa": "/flʌks/",
       "answers": [
        "флюс"
       ]
      },
      {
       "en": "copper",
+      "ipa": "/ˈkɑːpər/",
       "answers": [
        "медь"
       ]
      },
      {
       "en": "insulation",
+      "ipa": "/ˌɪnsəˈleɪʃən/",
       "answers": [
        "изоляция"
       ]
@@ -285,30 +325,35 @@
     [
      {
       "en": "wire",
+      "ipa": "/ˈwaɪər/",
       "answers": [
        "провод"
       ]
      },
      {
       "en": "cable",
+      "ipa": "/ˈkeɪbəl/",
       "answers": [
        "кабель"
       ]
      },
      {
       "en": "outlet",
+      "ipa": "/ˈaʊtlɛt/",
       "answers": [
        "розетка"
       ]
      },
      {
       "en": "switch",
+      "ipa": "/swɪtʃ/",
       "answers": [
        "выключатель"
       ]
      },
      {
       "en": "circuit breaker",
+      "ipa": "/ˈsɜːrkɪt ˈbreɪkər/",
       "answers": [
        "автоматический выключатель",
        "автомат"
@@ -316,6 +361,7 @@
      },
      {
       "en": "fuse",
+      "ipa": "/fjuːz/",
       "answers": [
        "предохранитель",
        "пробка"
@@ -323,12 +369,14 @@
      },
      {
       "en": "voltage",
+      "ipa": "/ˈvoʊltɪdʒ/",
       "answers": [
        "напряжение"
       ]
      },
      {
       "en": "current",
+      "ipa": "/ˈkɜːrənt/",
       "answers": [
        "ток",
        "сила тока"
@@ -336,6 +384,7 @@
      },
      {
       "en": "ground",
+      "ipa": "/ɡraʊnd/",
       "answers": [
        "заземление",
        "земля"
@@ -343,6 +392,7 @@
      },
      {
       "en": "junction box",
+      "ipa": "/ˈdʒʌŋkʃən bɑːks/",
       "answers": [
        "распределительная коробка",
        "соединительная коробка"
@@ -352,6 +402,7 @@
     [
      {
       "en": "conduit",
+      "ipa": "/ˈkɑːnduɪt/",
       "answers": [
        "кабель-канал",
        "кабельный канал",
@@ -361,54 +412,63 @@
      },
      {
       "en": "terminal",
+      "ipa": "/ˈtɜːrmɪnəl/",
       "answers": [
        "клемма"
       ]
      },
      {
       "en": "insulation",
+      "ipa": "/ˌɪnsəˈleɪʃən/",
       "answers": [
        "изоляция"
       ]
      },
      {
       "en": "short circuit",
+      "ipa": "/ʃɔːrt ˈsɜːrkɪt/",
       "answers": [
        "короткое замыкание"
       ]
      },
      {
       "en": "overload",
+      "ipa": "/ˌoʊvərˈloʊd/",
       "answers": [
        "перегрузка"
       ]
      },
      {
       "en": "transformer",
+      "ipa": "/trænsˈfɔːrmər/",
       "answers": [
        "трансформатор"
       ]
      },
      {
       "en": "resistance",
+      "ipa": "/rɪˈzɪstəns/",
       "answers": [
        "сопротивление"
       ]
      },
      {
       "en": "load",
+      "ipa": "/loʊd/",
       "answers": [
        "нагрузка"
       ]
      },
      {
       "en": "multimeter",
+      "ipa": "/ˈmʌltiˌmiːtər/",
       "answers": [
        "мультиметр"
       ]
      },
      {
       "en": "wire stripper",
+      "ipa": "/ˈwaɪər ˈstrɪpər/",
       "answers": [
        "стриппер",
        "инструмент для зачистки проводов",
@@ -419,6 +479,7 @@
     [
      {
       "en": "circuit",
+      "ipa": "/ˈsɜːrkɪt/",
       "answers": [
        "цепь",
        "электрическая цепь",
@@ -427,6 +488,7 @@
      },
      {
       "en": "plug",
+      "ipa": "/plʌɡ/",
       "answers": [
        "вилка",
        "штепсель"
@@ -434,12 +496,14 @@
      },
      {
       "en": "extension cord",
+      "ipa": "/ɪkˈstɛnʃən kɔːrd/",
       "answers": [
        "удлинитель"
       ]
      },
      {
       "en": "light bulb",
+      "ipa": "/laɪt bʌlb/",
       "answers": [
        "лампочка",
        "лампа"
@@ -447,30 +511,35 @@
      },
      {
       "en": "conductor",
+      "ipa": "/kənˈdʌktər/",
       "answers": [
        "проводник"
       ]
      },
      {
       "en": "alternating current",
+      "ipa": "/ˈɔːltərneɪtɪŋ ˈkɜːrənt/",
       "answers": [
        "переменный ток"
       ]
      },
      {
       "en": "direct current",
+      "ipa": "/dəˈrɛkt ˈkɜːrənt/",
       "answers": [
        "постоянный ток"
       ]
      },
      {
       "en": "generator",
+      "ipa": "/ˈdʒɛnəreɪtər/",
       "answers": [
        "генератор"
       ]
      },
      {
       "en": "surge protector",
+      "ipa": "/sɜːrdʒ prəˈtɛktər/",
       "answers": [
        "сетевой фильтр",
        "защита от перенапряжения",
@@ -479,6 +548,7 @@
      },
      {
       "en": "neutral wire",
+      "ipa": "/ˈnuːtrəl ˈwaɪər/",
       "answers": [
        "нулевой провод",
        "нейтраль",
@@ -490,6 +560,7 @@
     [
      {
       "en": "wiring",
+      "ipa": "/ˈwaɪərɪŋ/",
       "answers": [
        "проводка",
        "электропроводка"
@@ -497,6 +568,7 @@
      },
      {
       "en": "electrical tape",
+      "ipa": "/ɪˈlɛktrɪkəl teɪp/",
       "answers": [
        "изолента",
        "изоляционная лента"
@@ -504,6 +576,7 @@
      },
      {
       "en": "pliers",
+      "ipa": "/ˈplaɪərz/",
       "answers": [
        "плоскогубцы",
        "пассатижи"
@@ -511,6 +584,7 @@
      },
      {
       "en": "dimmer",
+      "ipa": "/ˈdɪmər/",
       "answers": [
        "диммер",
        "регулятор яркости"
@@ -518,6 +592,7 @@
      },
      {
       "en": "voltage tester",
+      "ipa": "/ˈvoʊltɪdʒ ˈtɛstər/",
       "answers": [
        "индикатор напряжения",
        "тестер напряжения",
@@ -526,6 +601,7 @@
      },
      {
       "en": "light socket",
+      "ipa": "/laɪt ˈsɑːkɪt/",
       "answers": [
        "патрон",
        "патрон для лампы"
@@ -533,12 +609,14 @@
      },
      {
       "en": "phase",
+      "ipa": "/feɪz/",
       "answers": [
        "фаза"
       ]
      },
      {
       "en": "power outage",
+      "ipa": "/ˈpaʊər ˈaʊtɪdʒ/",
       "answers": [
        "отключение электричества",
        "отключение электроэнергии",
@@ -547,6 +625,7 @@
      },
      {
       "en": "fuse box",
+      "ipa": "/fjuːz bɑːks/",
       "answers": [
        "блок предохранителей",
        "коробка предохранителей",
@@ -555,6 +634,7 @@
      },
      {
       "en": "smoke detector",
+      "ipa": "/smoʊk dɪˈtɛktər/",
       "answers": [
        "датчик дыма",
        "пожарный датчик",
@@ -572,12 +652,14 @@
     [
      {
       "en": "knife",
+      "ipa": "/naɪf/",
       "answers": [
        "нож"
       ]
      },
      {
       "en": "pan",
+      "ipa": "/pæn/",
       "answers": [
        "сковорода",
        "сковородка"
@@ -585,12 +667,14 @@
      },
      {
       "en": "pot",
+      "ipa": "/pɑːt/",
       "answers": [
        "кастрюля"
       ]
      },
      {
       "en": "oven",
+      "ipa": "/ˈʌvən/",
       "answers": [
        "духовка",
        "печь"
@@ -598,24 +682,28 @@
      },
      {
       "en": "stove",
+      "ipa": "/stoʊv/",
       "answers": [
        "плита"
       ]
      },
      {
       "en": "whisk",
+      "ipa": "/wɪsk/",
       "answers": [
        "венчик"
       ]
      },
      {
       "en": "ladle",
+      "ipa": "/ˈleɪdəl/",
       "answers": [
        "половник"
       ]
      },
      {
       "en": "cutting board",
+      "ipa": "/ˈkʌtɪŋ bɔːrd/",
       "answers": [
        "разделочная доска",
        "доска"
@@ -623,12 +711,14 @@
      },
      {
       "en": "grill",
+      "ipa": "/ɡrɪl/",
       "answers": [
        "гриль"
       ]
      },
      {
       "en": "simmer",
+      "ipa": "/ˈsɪmər/",
       "answers": [
        "томить",
        "варить на медленном огне",
@@ -639,6 +729,7 @@
     [
      {
       "en": "sauté",
+      "ipa": "/soʊˈteɪ/",
       "answers": [
        "обжарить",
        "пассеровать",
@@ -647,6 +738,7 @@
      },
      {
       "en": "dice",
+      "ipa": "/daɪs/",
       "answers": [
        "нарезать кубиками",
        "кубики"
@@ -654,6 +746,7 @@
      },
      {
       "en": "chop",
+      "ipa": "/tʃɑːp/",
       "answers": [
        "рубить",
        "нарезать",
@@ -662,12 +755,14 @@
      },
      {
       "en": "marinate",
+      "ipa": "/ˈmærɪneɪt/",
       "answers": [
        "мариновать"
       ]
      },
      {
       "en": "season",
+      "ipa": "/ˈsiːzən/",
       "answers": [
        "приправлять",
        "приправить",
@@ -676,6 +771,7 @@
      },
      {
       "en": "garnish",
+      "ipa": "/ˈɡɑːrnɪʃ/",
       "answers": [
        "украшать",
        "гарнир",
@@ -684,6 +780,7 @@
      },
      {
       "en": "blanch",
+      "ipa": "/blæntʃ/",
       "answers": [
        "бланшировать",
        "обдавать кипятком"
@@ -691,6 +788,7 @@
      },
      {
       "en": "knead",
+      "ipa": "/niːd/",
       "answers": [
        "месить",
        "замесить"
@@ -698,6 +796,7 @@
      },
      {
       "en": "roast",
+      "ipa": "/roʊst/",
       "answers": [
        "запекать",
        "жарить в духовке",
@@ -706,6 +805,7 @@
      },
      {
       "en": "broth",
+      "ipa": "/brɔːθ/",
       "answers": [
        "бульон"
       ]
@@ -714,6 +814,7 @@
     [
      {
       "en": "ingredient",
+      "ipa": "/ɪnˈɡriːdiənt/",
       "answers": [
        "ингредиент",
        "продукт",
@@ -722,18 +823,21 @@
      },
      {
       "en": "recipe",
+      "ipa": "/ˈrɛsəpi/",
       "answers": [
        "рецепт"
       ]
      },
      {
       "en": "dough",
+      "ipa": "/doʊ/",
       "answers": [
        "тесто"
       ]
      },
      {
       "en": "batter",
+      "ipa": "/ˈbætər/",
       "answers": [
        "кляр",
        "жидкое тесто"
@@ -741,12 +845,14 @@
      },
      {
       "en": "fillet",
+      "ipa": "/fɪˈleɪ/",
       "answers": [
        "филе"
       ]
      },
      {
       "en": "peel",
+      "ipa": "/piːl/",
       "answers": [
        "чистить",
        "очищать",
@@ -756,6 +862,7 @@
      },
      {
       "en": "grate",
+      "ipa": "/ɡreɪt/",
       "answers": [
        "тереть",
        "натирать",
@@ -764,6 +871,7 @@
      },
      {
       "en": "boil",
+      "ipa": "/bɔɪl/",
       "answers": [
        "кипятить",
        "варить",
@@ -772,6 +880,7 @@
      },
      {
       "en": "fry",
+      "ipa": "/fraɪ/",
       "answers": [
        "жарить",
        "обжаривать",
@@ -780,6 +889,7 @@
      },
      {
       "en": "steam",
+      "ipa": "/stiːm/",
       "answers": [
        "пар",
        "готовить на пару",
@@ -790,6 +900,7 @@
     [
      {
       "en": "sous chef",
+      "ipa": "/ˈsuː ʃɛf/",
       "answers": [
        "су-шеф",
        "су шеф",
@@ -798,18 +909,21 @@
      },
      {
       "en": "menu",
+      "ipa": "/ˈmɛnjuː/",
       "answers": [
        "меню"
       ]
      },
      {
       "en": "appetizer",
+      "ipa": "/ˈæpɪtaɪzər/",
       "answers": [
        "закуска"
       ]
      },
      {
       "en": "main course",
+      "ipa": "/meɪn kɔːrs/",
       "answers": [
        "основное блюдо",
        "горячее",
@@ -818,18 +932,21 @@
      },
      {
       "en": "dessert",
+      "ipa": "/dɪˈzɜːrt/",
       "answers": [
        "десерт"
       ]
      },
      {
       "en": "side dish",
+      "ipa": "/saɪd dɪʃ/",
       "answers": [
        "гарнир"
       ]
      },
      {
       "en": "leftovers",
+      "ipa": "/ˈlɛftoʊvərz/",
       "answers": [
        "остатки",
        "остатки еды"
@@ -837,6 +954,7 @@
      },
      {
       "en": "mince",
+      "ipa": "/mɪns/",
       "answers": [
        "измельчать",
        "фарш",
@@ -845,6 +963,7 @@
      },
      {
       "en": "skewer",
+      "ipa": "/ˈskjuːər/",
       "answers": [
        "шампур",
        "шпажка"
@@ -852,6 +971,7 @@
      },
      {
       "en": "deglaze",
+      "ipa": "/diːˈɡleɪz/",
       "answers": [
        "деглазировать",
        "деглазация"
@@ -868,6 +988,7 @@
     [
      {
       "en": "patient",
+      "ipa": "/ˈpeɪʃənt/",
       "answers": [
        "пациент",
        "больной"
@@ -875,6 +996,7 @@
      },
      {
       "en": "nurse",
+      "ipa": "/nɜːrs/",
       "answers": [
        "медсестра",
        "медбрат"
@@ -882,6 +1004,7 @@
      },
      {
       "en": "surgery",
+      "ipa": "/ˈsɜːrdʒəri/",
       "answers": [
        "операция",
        "хирургия"
@@ -889,24 +1012,28 @@
      },
      {
       "en": "prescription",
+      "ipa": "/prɪˈskrɪpʃən/",
       "answers": [
        "рецепт"
       ]
      },
      {
       "en": "symptom",
+      "ipa": "/ˈsɪmptəm/",
       "answers": [
        "симптом"
       ]
      },
      {
       "en": "diagnosis",
+      "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
       "answers": [
        "диагноз"
       ]
      },
      {
       "en": "fever",
+      "ipa": "/ˈfiːvər/",
       "answers": [
        "жар",
        "лихорадка",
@@ -915,6 +1042,7 @@
      },
      {
       "en": "blood pressure",
+      "ipa": "/blʌd ˈprɛʃər/",
       "answers": [
        "давление",
        "кровяное давление",
@@ -923,12 +1051,14 @@
      },
      {
       "en": "pulse",
+      "ipa": "/pʌls/",
       "answers": [
        "пульс"
       ]
      },
      {
       "en": "injection",
+      "ipa": "/ɪnˈdʒɛkʃən/",
       "answers": [
        "инъекция",
        "укол"
@@ -938,6 +1068,7 @@
     [
      {
       "en": "stethoscope",
+      "ipa": "/ˈstɛθəskoʊp/",
       "answers": [
        "стетоскоп",
        "фонендоскоп"
@@ -945,12 +1076,14 @@
      },
      {
       "en": "syringe",
+      "ipa": "/sɪˈrɪndʒ/",
       "answers": [
        "шприц"
       ]
      },
      {
       "en": "ambulance",
+      "ipa": "/ˈæmbjələns/",
       "answers": [
        "скорая помощь",
        "скорая",
@@ -959,6 +1092,7 @@
      },
      {
       "en": "anesthesia",
+      "ipa": "/ˌænəsˈθiːʒə/",
       "answers": [
        "анестезия",
        "наркоз"
@@ -966,24 +1100,28 @@
      },
      {
       "en": "allergy",
+      "ipa": "/ˈælərdʒi/",
       "answers": [
        "аллергия"
       ]
      },
      {
       "en": "wound",
+      "ipa": "/wuːnd/",
       "answers": [
        "рана"
       ]
      },
      {
       "en": "fracture",
+      "ipa": "/ˈfræktʃər/",
       "answers": [
        "перелом"
       ]
      },
      {
       "en": "dose",
+      "ipa": "/doʊs/",
       "answers": [
        "доза",
        "дозировка"
@@ -991,12 +1129,14 @@
      },
      {
       "en": "ward",
+      "ipa": "/wɔːrd/",
       "answers": [
        "палата"
       ]
      },
      {
       "en": "discharge",
+      "ipa": "/ˈdɪstʃɑːrdʒ/",
       "answers": [
        "выписка",
        "выписывать"
@@ -1006,6 +1146,7 @@
     [
      {
       "en": "thermometer",
+      "ipa": "/θərˈmɑːmɪtər/",
       "answers": [
        "термометр",
        "градусник"
@@ -1013,6 +1154,7 @@
      },
      {
       "en": "bandage",
+      "ipa": "/ˈbændɪdʒ/",
       "answers": [
        "бинт",
        "повязка"
@@ -1020,6 +1162,7 @@
      },
      {
       "en": "X-ray",
+      "ipa": "/ˈɛks reɪ/",
       "answers": [
        "рентген",
        "рентгеновский снимок"
@@ -1027,6 +1170,7 @@
      },
      {
       "en": "clinic",
+      "ipa": "/ˈklɪnɪk/",
       "answers": [
        "клиника",
        "поликлиника"
@@ -1034,6 +1178,7 @@
      },
      {
       "en": "emergency room",
+      "ipa": "/ɪˈmɜːrdʒənsi ruːm/",
       "answers": [
        "приемный покой",
        "отделение неотложной помощи",
@@ -1042,12 +1187,14 @@
      },
      {
       "en": "surgeon",
+      "ipa": "/ˈsɜːrdʒən/",
       "answers": [
        "хирург"
       ]
      },
      {
       "en": "vaccine",
+      "ipa": "/vækˈsiːn/",
       "answers": [
        "вакцина",
        "прививка"
@@ -1055,18 +1202,21 @@
      },
      {
       "en": "blood test",
+      "ipa": "/blʌd tɛst/",
       "answers": [
        "анализ крови"
       ]
      },
      {
       "en": "cast",
+      "ipa": "/kæst/",
       "answers": [
        "гипс"
       ]
      },
      {
       "en": "stitches",
+      "ipa": "/ˈstɪtʃɪz/",
       "answers": [
        "швы",
        "стежки"
@@ -1076,12 +1226,14 @@
     [
      {
       "en": "treatment",
+      "ipa": "/ˈtriːtmənt/",
       "answers": [
        "лечение"
       ]
      },
      {
       "en": "recovery",
+      "ipa": "/rɪˈkʌvəri/",
       "answers": [
        "выздоровление",
        "восстановление"
@@ -1089,18 +1241,21 @@
      },
      {
       "en": "infection",
+      "ipa": "/ɪnˈfɛkʃən/",
       "answers": [
        "инфекция"
       ]
      },
      {
       "en": "inflammation",
+      "ipa": "/ˌɪnfləˈmeɪʃən/",
       "answers": [
        "воспаление"
       ]
      },
      {
       "en": "painkiller",
+      "ipa": "/ˈpeɪnˌkɪlər/",
       "answers": [
        "обезболивающее",
        "обезболивающее средство"
@@ -1108,6 +1263,7 @@
      },
      {
       "en": "side effect",
+      "ipa": "/saɪd ɪˈfɛkt/",
       "answers": [
        "побочный эффект",
        "побочное действие"
@@ -1115,6 +1271,7 @@
      },
      {
       "en": "appointment",
+      "ipa": "/əˈpɔɪntmənt/",
       "answers": [
        "прием",
        "запись на прием",
@@ -1123,12 +1280,14 @@
      },
      {
       "en": "referral",
+      "ipa": "/rɪˈfɜːrəl/",
       "answers": [
        "направление"
       ]
      },
      {
       "en": "heart attack",
+      "ipa": "/hɑːrt əˈtæk/",
       "answers": [
        "инфаркт",
        "сердечный приступ"
@@ -1136,6 +1295,7 @@
      },
      {
       "en": "oxygen",
+      "ipa": "/ˈɑːksɪdʒən/",
       "answers": [
        "кислород"
       ]
@@ -1151,6 +1311,7 @@
     [
      {
       "en": "bug",
+      "ipa": "/bʌɡ/",
       "answers": [
        "баг",
        "ошибка"
@@ -1158,30 +1319,35 @@
      },
      {
       "en": "function",
+      "ipa": "/ˈfʌŋkʃən/",
       "answers": [
        "функция"
       ]
      },
      {
       "en": "variable",
+      "ipa": "/ˈvɛriəbəl/",
       "answers": [
        "переменная"
       ]
      },
      {
       "en": "loop",
+      "ipa": "/luːp/",
       "answers": [
        "цикл"
       ]
      },
      {
       "en": "array",
+      "ipa": "/əˈreɪ/",
       "answers": [
        "массив"
       ]
      },
      {
       "en": "database",
+      "ipa": "/ˈdeɪtəbeɪs/",
       "answers": [
        "база данных",
        "бд"
@@ -1189,12 +1355,14 @@
      },
      {
       "en": "server",
+      "ipa": "/ˈsɜːrvər/",
       "answers": [
        "сервер"
       ]
      },
      {
       "en": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
       "answers": [
        "развертывать",
        "развернуть",
@@ -1204,6 +1372,7 @@
      },
      {
       "en": "commit",
+      "ipa": "/kəˈmɪt/",
       "answers": [
        "коммит",
        "фиксация",
@@ -1212,6 +1381,7 @@
      },
      {
       "en": "branch",
+      "ipa": "/bræntʃ/",
       "answers": [
        "ветка"
       ]
@@ -1220,18 +1390,21 @@
     [
      {
       "en": "compiler",
+      "ipa": "/kəmˈpaɪlər/",
       "answers": [
        "компилятор"
       ]
      },
      {
       "en": "framework",
+      "ipa": "/ˈfreɪmwɜːrk/",
       "answers": [
        "фреймворк"
       ]
      },
      {
       "en": "debug",
+      "ipa": "/diːˈbʌɡ/",
       "answers": [
        "отладка",
        "отлаживать",
@@ -1240,12 +1413,14 @@
      },
      {
       "en": "repository",
+      "ipa": "/rɪˈpɑːzətɔːri/",
       "answers": [
        "репозиторий"
       ]
      },
      {
       "en": "merge",
+      "ipa": "/mɜːrdʒ/",
       "answers": [
        "слияние",
        "слить",
@@ -1255,6 +1430,7 @@
      },
      {
       "en": "API",
+      "ipa": "/ˌeɪ piː ˈaɪ/",
       "answers": [
        "api",
        "апи",
@@ -1263,6 +1439,7 @@
      },
      {
       "en": "endpoint",
+      "ipa": "/ˈɛndpɔɪnt/",
       "answers": [
        "эндпоинт",
        "конечная точка"
@@ -1270,12 +1447,14 @@
      },
      {
       "en": "request",
+      "ipa": "/rɪˈkwɛst/",
       "answers": [
        "запрос"
       ]
      },
      {
       "en": "cache",
+      "ipa": "/kæʃ/",
       "answers": [
        "кэш",
        "кеш"
@@ -1283,6 +1462,7 @@
      },
      {
       "en": "thread",
+      "ipa": "/θrɛd/",
       "answers": [
        "поток",
        "нить"
@@ -1292,18 +1472,21 @@
     [
      {
       "en": "algorithm",
+      "ipa": "/ˈælɡərɪðəm/",
       "answers": [
        "алгоритм"
       ]
      },
      {
       "en": "string",
+      "ipa": "/strɪŋ/",
       "answers": [
        "строка"
       ]
      },
      {
       "en": "integer",
+      "ipa": "/ˈɪntɪdʒər/",
       "answers": [
        "целое число",
        "целое",
@@ -1312,6 +1495,7 @@
      },
      {
       "en": "boolean",
+      "ipa": "/ˈbuːliən/",
       "answers": [
        "булево",
        "булев тип",
@@ -1322,36 +1506,42 @@
      },
      {
       "en": "class",
+      "ipa": "/klæs/",
       "answers": [
        "класс"
       ]
      },
      {
       "en": "object",
+      "ipa": "/ˈɑːbdʒɛkt/",
       "answers": [
        "объект"
       ]
      },
      {
       "en": "library",
+      "ipa": "/ˈlaɪbrɛri/",
       "answers": [
        "библиотека"
       ]
      },
      {
       "en": "syntax",
+      "ipa": "/ˈsɪntæks/",
       "answers": [
        "синтаксис"
       ]
      },
      {
       "en": "exception",
+      "ipa": "/ɪkˈsɛpʃən/",
       "answers": [
        "исключение"
       ]
      },
      {
       "en": "pull request",
+      "ipa": "/pʊl rɪˈkwɛst/",
       "answers": [
        "пул реквест",
        "пулл реквест",
@@ -1362,6 +1552,7 @@
     [
      {
       "en": "frontend",
+      "ipa": "/ˈfrʌnt ɛnd/",
       "answers": [
        "фронтенд",
        "фронт",
@@ -1370,6 +1561,7 @@
      },
      {
       "en": "backend",
+      "ipa": "/ˈbæk ɛnd/",
       "answers": [
        "бэкенд",
        "бекенд",
@@ -1378,6 +1570,7 @@
      },
      {
       "en": "authentication",
+      "ipa": "/ɔːˌθɛntɪˈkeɪʃən/",
       "answers": [
        "аутентификация",
        "авторизация",
@@ -1386,24 +1579,28 @@
      },
      {
       "en": "encryption",
+      "ipa": "/ɪnˈkrɪpʃən/",
       "answers": [
        "шифрование"
       ]
      },
      {
       "en": "token",
+      "ipa": "/ˈtoʊkən/",
       "answers": [
        "токен"
       ]
      },
      {
       "en": "dependency",
+      "ipa": "/dɪˈpɛndənsi/",
       "answers": [
        "зависимость"
       ]
      },
      {
       "en": "pipeline",
+      "ipa": "/ˈpaɪplaɪn/",
       "answers": [
        "конвейер",
        "пайплайн"
@@ -1411,12 +1608,14 @@
      },
      {
       "en": "container",
+      "ipa": "/kənˈteɪnər/",
       "answers": [
        "контейнер"
       ]
      },
      {
       "en": "refactoring",
+      "ipa": "/ˌriːˈfæktərɪŋ/",
       "answers": [
        "рефакторинг",
        "рефакторить"
@@ -1424,6 +1623,7 @@
      },
      {
       "en": "scalability",
+      "ipa": "/ˌskeɪləˈbɪləti/",
       "answers": [
        "масштабируемость"
       ]
@@ -1439,42 +1639,49 @@
     [
      {
       "en": "brick",
+      "ipa": "/brɪk/",
       "answers": [
        "кирпич"
       ]
      },
      {
       "en": "cement",
+      "ipa": "/sɪˈmɛnt/",
       "answers": [
        "цемент"
       ]
      },
      {
       "en": "concrete",
+      "ipa": "/ˈkɑːnkriːt/",
       "answers": [
        "бетон"
       ]
      },
      {
       "en": "foundation",
+      "ipa": "/faʊnˈdeɪʃən/",
       "answers": [
        "фундамент"
       ]
      },
      {
       "en": "wall",
+      "ipa": "/wɔːl/",
       "answers": [
        "стена"
       ]
      },
      {
       "en": "roof",
+      "ipa": "/ruːf/",
       "answers": [
        "крыша"
       ]
      },
      {
       "en": "scaffolding",
+      "ipa": "/ˈskæfəldɪŋ/",
       "answers": [
        "строительные леса",
        "леса"
@@ -1482,18 +1689,21 @@
      },
      {
       "en": "shovel",
+      "ipa": "/ˈʃʌvəl/",
       "answers": [
        "лопата"
       ]
      },
      {
       "en": "hammer",
+      "ipa": "/ˈhæmər/",
       "answers": [
        "молоток"
       ]
      },
      {
       "en": "ladder",
+      "ipa": "/ˈlædər/",
       "answers": [
        "лестница",
        "стремянка"
@@ -1503,6 +1713,7 @@
     [
      {
       "en": "drill",
+      "ipa": "/drɪl/",
       "answers": [
        "дрель",
        "сверло",
@@ -1511,6 +1722,7 @@
      },
      {
       "en": "plaster",
+      "ipa": "/ˈplæstər/",
       "answers": [
        "штукатурка",
        "гипс"
@@ -1518,12 +1730,14 @@
      },
      {
       "en": "beam",
+      "ipa": "/biːm/",
       "answers": [
        "балка"
       ]
      },
      {
       "en": "blueprint",
+      "ipa": "/ˈbluːprɪnt/",
       "answers": [
        "чертеж",
        "план"
@@ -1531,6 +1745,7 @@
      },
      {
       "en": "crane",
+      "ipa": "/kreɪn/",
       "answers": [
        "кран",
        "подъемный кран"
@@ -1538,12 +1753,14 @@
      },
      {
       "en": "wheelbarrow",
+      "ipa": "/ˈwiːlˌbæroʊ/",
       "answers": [
        "тачка"
       ]
      },
      {
       "en": "trowel",
+      "ipa": "/ˈtraʊəl/",
       "answers": [
        "мастерок",
        "кельма"
@@ -1551,6 +1768,7 @@
      },
      {
       "en": "helmet",
+      "ipa": "/ˈhɛlmɪt/",
       "answers": [
        "каска",
        "шлем"
@@ -1558,6 +1776,7 @@
      },
      {
       "en": "tile",
+      "ipa": "/taɪl/",
       "answers": [
        "плитка",
        "кафель"
@@ -1565,6 +1784,7 @@
      },
      {
       "en": "level",
+      "ipa": "/ˈlɛvəl/",
       "answers": [
        "уровень"
       ]
@@ -1573,12 +1793,14 @@
     [
      {
       "en": "nail",
+      "ipa": "/neɪl/",
       "answers": [
        "гвоздь"
       ]
      },
      {
       "en": "screw",
+      "ipa": "/skruː/",
       "answers": [
        "шуруп",
        "винт",
@@ -1587,6 +1809,7 @@
      },
      {
       "en": "paint",
+      "ipa": "/peɪnt/",
       "answers": [
        "краска",
        "красить"
@@ -1594,18 +1817,21 @@
      },
      {
       "en": "ceiling",
+      "ipa": "/ˈsiːlɪŋ/",
       "answers": [
        "потолок"
       ]
      },
      {
       "en": "floor",
+      "ipa": "/flɔːr/",
       "answers": [
        "пол"
       ]
      },
      {
       "en": "frame",
+      "ipa": "/freɪm/",
       "answers": [
        "каркас",
        "рама"
@@ -1613,6 +1839,7 @@
      },
      {
       "en": "insulation",
+      "ipa": "/ˌɪnsəˈleɪʃən/",
       "answers": [
        "утеплитель",
        "изоляция",
@@ -1621,12 +1848,14 @@
      },
      {
       "en": "sand",
+      "ipa": "/sænd/",
       "answers": [
        "песок"
       ]
      },
      {
       "en": "gravel",
+      "ipa": "/ˈɡrævəl/",
       "answers": [
        "гравий",
        "щебень"
@@ -1634,6 +1863,7 @@
      },
      {
       "en": "excavator",
+      "ipa": "/ˈɛkskəveɪtər/",
       "answers": [
        "экскаватор"
       ]
@@ -1642,6 +1872,7 @@
     [
      {
       "en": "mortar",
+      "ipa": "/ˈmɔːrtər/",
       "answers": [
        "раствор",
        "строительный раствор"
@@ -1649,12 +1880,14 @@
      },
      {
       "en": "rebar",
+      "ipa": "/ˈriːbɑːr/",
       "answers": [
        "арматура"
       ]
      },
      {
       "en": "crew",
+      "ipa": "/kruː/",
       "answers": [
        "бригада",
        "команда"
@@ -1662,6 +1895,7 @@
      },
      {
       "en": "foreman",
+      "ipa": "/ˈfɔːrmən/",
       "answers": [
        "прораб",
        "бригадир"
@@ -1669,6 +1903,7 @@
      },
      {
       "en": "permit",
+      "ipa": "/ˈpɜːrmɪt/",
       "answers": [
        "разрешение",
        "разрешение на строительство"
@@ -1676,6 +1911,7 @@
      },
      {
       "en": "demolition",
+      "ipa": "/ˌdɛməˈlɪʃən/",
       "answers": [
        "снос",
        "демонтаж"
@@ -1683,6 +1919,7 @@
      },
      {
       "en": "renovation",
+      "ipa": "/ˌrɛnəˈveɪʃən/",
       "answers": [
        "ремонт",
        "реконструкция"
@@ -1690,18 +1927,21 @@
      },
      {
       "en": "welding",
+      "ipa": "/ˈwɛldɪŋ/",
       "answers": [
        "сварка"
       ]
      },
      {
       "en": "drywall",
+      "ipa": "/ˈdraɪwɔːl/",
       "answers": [
        "гипсокартон"
       ]
      },
      {
       "en": "safety harness",
+      "ipa": "/ˈseɪfti ˈhɑːrnɪs/",
       "answers": [
        "страховочная привязь",
        "страховка",
