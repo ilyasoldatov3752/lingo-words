@@ -1,1955 +1,1579 @@
 {
- "version": 1,
+ "version": 2,
  "professions": [
   {
    "id": "plumber",
    "name": "Водопроводчик",
    "enName": "Plumber",
-   "levels": [
-    [
-     {
-      "en": "pipe",
-      "ipa": "/paɪp/",
-      "answers": [
-       "труба",
-       "трубка"
+   "blocks": [
+    {
+     "text": "Tom is a plumber. Today he goes to a small house. In the kitchen the *faucet* has a *leak*. Water drips into the *sink*. Tom takes his *wrench* and closes the *valve*. Then he sees an old *pipe* under the sink. The *pressure* of the water is too high. In the bathroom the *toilet* has a *clog*. Tom takes a *plunger*, and the *drain* works again. The *shower* is fine, but the *bathtub* fills slowly. He takes a *hose* and starts a *pump*. The family is happy. Tom goes home.",
+     "textRu": "Том — сантехник. Сегодня он идёт в маленький дом. На кухне у *крана* *протечка*. Вода капает в *раковину*. Том берёт *ключ* и закрывает *вентиль*. Потом он видит старую *трубу* под раковиной. *Давление* воды слишком высокое. В ванной в *унитазе* *засор*. Том берёт *вантуз*, и *слив* снова работает. *Душ* в порядке, но *ванна* наполняется медленно. Он берёт *шланг* и включает *насос*. Семья довольна. Том идёт домой.",
+     "levels": [
+      [
+       {
+        "en": "pipe",
+        "ipa": "/paɪp/",
+        "answers": [
+         "труба",
+         "трубка"
+        ]
+       },
+       {
+        "en": "faucet",
+        "ipa": "/ˈfɔːsɪt/",
+        "answers": [
+         "кран",
+         "смеситель"
+        ]
+       },
+       {
+        "en": "wrench",
+        "ipa": "/rɛntʃ/",
+        "answers": [
+         "ключ",
+         "гаечный ключ"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "leak",
+        "ipa": "/liːk/",
+        "answers": [
+         "протечка",
+         "утечка",
+         "течь"
+        ]
+       },
+       {
+        "en": "sink",
+        "ipa": "/sɪŋk/",
+        "answers": [
+         "раковина",
+         "мойка"
+        ]
+       },
+       {
+        "en": "drain",
+        "ipa": "/dreɪn/",
+        "answers": [
+         "слив",
+         "сток"
+        ]
+       },
+       {
+        "en": "valve",
+        "ipa": "/vælv/",
+        "answers": [
+         "клапан",
+         "вентиль"
+        ]
+       },
+       {
+        "en": "pressure",
+        "ipa": "/ˈprɛʃər/",
+        "answers": [
+         "давление"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "toilet",
+        "ipa": "/ˈtɔɪlɪt/",
+        "answers": [
+         "унитаз",
+         "туалет"
+        ]
+       },
+       {
+        "en": "bathtub",
+        "ipa": "/ˈbæθˌtʌb/",
+        "answers": [
+         "ванна"
+        ]
+       },
+       {
+        "en": "shower",
+        "ipa": "/ˈʃaʊər/",
+        "answers": [
+         "душ"
+        ]
+       },
+       {
+        "en": "plunger",
+        "ipa": "/ˈplʌndʒər/",
+        "answers": [
+         "вантуз"
+        ]
+       },
+       {
+        "en": "hose",
+        "ipa": "/hoʊz/",
+        "answers": [
+         "шланг"
+        ]
+       },
+       {
+        "en": "pump",
+        "ipa": "/pʌmp/",
+        "answers": [
+         "насос"
+        ]
+       },
+       {
+        "en": "clog",
+        "ipa": "/klɑːɡ/",
+        "answers": [
+         "засор"
+        ]
+       }
       ]
-     },
-     {
-      "en": "faucet",
-      "ipa": "/ˈfɔːsɪt/",
-      "answers": [
-       "кран",
-       "смеситель"
+     ]
+    },
+    {
+     "text": "Mia has a cold house. A plumber, Ben, comes to check the *boiler*. The *radiator* is cold, and the *thermostat* shows the wrong number. Ben opens a small box and finds a loose *nut* and a *bolt*. He changes an old *gasket* and a *washer*. Then he looks at the *thread* on the pipe. It is damaged, so he takes a new *fitting*. He adds an *elbow* and a *coupling*. A good *seal* is important, so he uses *sealant*. Under the sink he checks the *trap*. Then he goes to the *sewer* line in the yard. Now the house is warm again.",
+     "textRu": "У Мии холодный дом. Сантехник Бен приходит проверить *котёл*. *Радиатор* холодный, а *термостат* показывает не то число. Бен открывает маленькую коробку и находит свободную *гайку* и *болт*. Он меняет старую *прокладку* и *шайбу*. Потом он смотрит на *резьбу* на трубе. Она повреждена, поэтому он берёт новый *фитинг*. Он добавляет *колено* и *муфту*. Хороший *уплотнитель* важен, поэтому он берёт *герметик*. Под раковиной он проверяет *сифон*. Потом он идёт к линии *канализации* во дворе. Теперь в доме снова тепло.",
+     "levels": [
+      [
+       {
+        "en": "nut",
+        "ipa": "/nʌt/",
+        "answers": [
+         "гайка"
+        ]
+       },
+       {
+        "en": "bolt",
+        "ipa": "/boʊlt/",
+        "answers": [
+         "болт"
+        ]
+       },
+       {
+        "en": "boiler",
+        "ipa": "/ˈbɔɪlər/",
+        "answers": [
+         "котел"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "radiator",
+        "ipa": "/ˈreɪdieɪtər/",
+        "answers": [
+         "радиатор"
+        ]
+       },
+       {
+        "en": "thermostat",
+        "ipa": "/ˈθɜːrməstæt/",
+        "answers": [
+         "термостат"
+        ]
+       },
+       {
+        "en": "gasket",
+        "ipa": "/ˈɡæskɪt/",
+        "answers": [
+         "прокладка"
+        ]
+       },
+       {
+        "en": "washer",
+        "ipa": "/ˈwɑːʃər/",
+        "answers": [
+         "шайба",
+         "прокладка"
+        ]
+       },
+       {
+        "en": "thread",
+        "ipa": "/θrɛd/",
+        "answers": [
+         "резьба"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "fitting",
+        "ipa": "/ˈfɪtɪŋ/",
+        "answers": [
+         "фитинг"
+        ]
+       },
+       {
+        "en": "elbow",
+        "ipa": "/ˈɛlboʊ/",
+        "answers": [
+         "колено",
+         "угольник",
+         "отвод"
+        ]
+       },
+       {
+        "en": "coupling",
+        "ipa": "/ˈkʌplɪŋ/",
+        "answers": [
+         "муфта"
+        ]
+       },
+       {
+        "en": "seal",
+        "ipa": "/siːl/",
+        "answers": [
+         "уплотнитель",
+         "уплотнение"
+        ]
+       },
+       {
+        "en": "sealant",
+        "ipa": "/ˈsiːlənt/",
+        "answers": [
+         "герметик"
+        ]
+       },
+       {
+        "en": "trap",
+        "ipa": "/træp/",
+        "answers": [
+         "сифон",
+         "гидрозатвор"
+        ]
+       },
+       {
+        "en": "sewer",
+        "ipa": "/ˈsuːər/",
+        "answers": [
+         "канализация"
+        ]
+       }
       ]
-     },
-     {
-      "en": "wrench",
-      "ipa": "/rɛntʃ/",
-      "answers": [
-       "ключ",
-       "гаечный ключ"
-      ]
-     },
-     {
-      "en": "leak",
-      "ipa": "/liːk/",
-      "answers": [
-       "протечка",
-       "утечка",
-       "течь"
-      ]
-     },
-     {
-      "en": "drain",
-      "ipa": "/dreɪn/",
-      "answers": [
-       "слив",
-       "сток"
-      ]
-     },
-     {
-      "en": "sink",
-      "ipa": "/sɪŋk/",
-      "answers": [
-       "раковина",
-       "мойка"
-      ]
-     },
-     {
-      "en": "toilet",
-      "ipa": "/ˈtɔɪlɪt/",
-      "answers": [
-       "унитаз",
-       "туалет"
-      ]
-     },
-     {
-      "en": "bathtub",
-      "ipa": "/ˈbæθˌtʌb/",
-      "answers": [
-       "ванна"
-      ]
-     },
-     {
-      "en": "shower",
-      "ipa": "/ˈʃaʊər/",
-      "answers": [
-       "душ"
-      ]
-     },
-     {
-      "en": "valve",
-      "ipa": "/vælv/",
-      "answers": [
-       "клапан",
-       "вентиль"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "gasket",
-      "ipa": "/ˈɡæskɪt/",
-      "answers": [
-       "прокладка"
-      ]
-     },
-     {
-      "en": "washer",
-      "ipa": "/ˈwɑːʃər/",
-      "answers": [
-       "шайба",
-       "прокладка"
-      ]
-     },
-     {
-      "en": "seal",
-      "ipa": "/siːl/",
-      "answers": [
-       "уплотнитель",
-       "уплотнение"
-      ]
-     },
-     {
-      "en": "fitting",
-      "ipa": "/ˈfɪtɪŋ/",
-      "answers": [
-       "фитинг"
-      ]
-     },
-     {
-      "en": "elbow",
-      "ipa": "/ˈɛlboʊ/",
-      "answers": [
-       "колено",
-       "угольник",
-       "отвод"
-      ]
-     },
-     {
-      "en": "coupling",
-      "ipa": "/ˈkʌplɪŋ/",
-      "answers": [
-       "муфта"
-      ]
-     },
-     {
-      "en": "thread",
-      "ipa": "/θrɛd/",
-      "answers": [
-       "резьба"
-      ]
-     },
-     {
-      "en": "nut",
-      "ipa": "/nʌt/",
-      "answers": [
-       "гайка"
-      ]
-     },
-     {
-      "en": "bolt",
-      "ipa": "/boʊlt/",
-      "answers": [
-       "болт"
-      ]
-     },
-     {
-      "en": "clog",
-      "ipa": "/klɑːɡ/",
-      "answers": [
-       "засор"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "plunger",
-      "ipa": "/ˈplʌndʒər/",
-      "answers": [
-       "вантуз"
-      ]
-     },
-     {
-      "en": "sewer",
-      "ipa": "/ˈsuːər/",
-      "answers": [
-       "канализация"
-      ]
-     },
-     {
-      "en": "pressure",
-      "ipa": "/ˈprɛʃər/",
-      "answers": [
-       "давление"
-      ]
-     },
-     {
-      "en": "hose",
-      "ipa": "/hoʊz/",
-      "answers": [
-       "шланг"
-      ]
-     },
-     {
-      "en": "pump",
-      "ipa": "/pʌmp/",
-      "answers": [
-       "насос"
-      ]
-     },
-     {
-      "en": "boiler",
-      "ipa": "/ˈbɔɪlər/",
-      "answers": [
-       "котел"
-      ]
-     },
-     {
-      "en": "radiator",
-      "ipa": "/ˈreɪdieɪtər/",
-      "answers": [
-       "радиатор"
-      ]
-     },
-     {
-      "en": "thermostat",
-      "ipa": "/ˈθɜːrməstæt/",
-      "answers": [
-       "термостат"
-      ]
-     },
-     {
-      "en": "sealant",
-      "ipa": "/ˈsiːlənt/",
-      "answers": [
-       "герметик"
-      ]
-     },
-     {
-      "en": "trap",
-      "ipa": "/træp/",
-      "answers": [
-       "сифон",
-       "гидрозатвор"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "water heater",
-      "ipa": "/ˈwɔːtər ˈhiːtər/",
-      "answers": [
-       "водонагреватель",
-       "бойлер"
-      ]
-     },
-     {
-      "en": "water meter",
-      "ipa": "/ˈwɔːtər ˈmiːtər/",
-      "answers": [
-       "счетчик воды",
-       "водосчетчик"
-      ]
-     },
-     {
-      "en": "shutoff valve",
-      "ipa": "/ˈʃʌtɔːf vælv/",
-      "answers": [
-       "запорный клапан",
-       "запорный вентиль",
-       "запорная арматура"
-      ]
-     },
-     {
-      "en": "pipe wrench",
-      "ipa": "/paɪp rɛntʃ/",
-      "answers": [
-       "трубный ключ",
-       "газовый ключ"
-      ]
-     },
-     {
-      "en": "drain snake",
-      "ipa": "/dreɪn sneɪk/",
-      "answers": [
-       "сантехнический трос",
-       "трос"
-      ]
-     },
-     {
-      "en": "septic tank",
-      "ipa": "/ˈsɛptɪk tæŋk/",
-      "answers": [
-       "септик"
-      ]
-     },
-     {
-      "en": "solder",
-      "ipa": "/ˈsɑːdər/",
-      "answers": [
-       "припой",
-       "паять"
-      ]
-     },
-     {
-      "en": "flux",
-      "ipa": "/flʌks/",
-      "answers": [
-       "флюс"
-      ]
-     },
-     {
-      "en": "copper",
-      "ipa": "/ˈkɑːpər/",
-      "answers": [
-       "медь"
-      ]
-     },
-     {
-      "en": "insulation",
-      "ipa": "/ˌɪnsəˈleɪʃən/",
-      "answers": [
-       "изоляция"
-      ]
-     }
-    ]
+     ]
+    }
    ]
   },
   {
    "id": "electrician",
    "name": "Электрик",
    "enName": "Electrician",
-   "levels": [
-    [
-     {
-      "en": "wire",
-      "ipa": "/ˈwaɪər/",
-      "answers": [
-       "провод"
+   "blocks": [
+    {
+     "text": "Sam is an electrician. A woman calls him because the lights do not work. Sam checks the *outlet* first. He sees a bad *wire* and a loose *cable*. He turns off the *circuit breaker*. A *fuse* is burned too. The *voltage* is very low. Sam tests the *current* and the *ground*. He opens the *junction box* and finds a *short circuit*. There is an *overload* in the line. He changes the *switch*. A new *light bulb* goes in the lamp. The woman has an *extension cord* with a bad *plug*. Sam changes it. Now everything works.",
+     "textRu": "Сэм — электрик. Женщина звонит ему, потому что свет не работает. Сначала Сэм проверяет *розетку*. Он видит плохой *провод* и свободный *кабель*. Он выключает *автомат*. *Предохранитель* тоже сгорел. *Напряжение* очень низкое. Сэм проверяет *ток* и *заземление*. Он открывает *распределительную коробку* и находит *короткое замыкание*. В линии есть *перегрузка*. Он меняет *выключатель*. В лампу вставляют новую *лампочку*. У женщины есть *удлинитель* с плохой *вилкой*. Сэм меняет её. Теперь всё работает.",
+     "levels": [
+      [
+       {
+        "en": "wire",
+        "ipa": "/ˈwaɪər/",
+        "answers": [
+         "провод"
+        ]
+       },
+       {
+        "en": "cable",
+        "ipa": "/ˈkeɪbəl/",
+        "answers": [
+         "кабель"
+        ]
+       },
+       {
+        "en": "outlet",
+        "ipa": "/ˈaʊtlɛt/",
+        "answers": [
+         "розетка"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "switch",
+        "ipa": "/swɪtʃ/",
+        "answers": [
+         "выключатель"
+        ]
+       },
+       {
+        "en": "fuse",
+        "ipa": "/fjuːz/",
+        "answers": [
+         "предохранитель",
+         "пробка"
+        ]
+       },
+       {
+        "en": "voltage",
+        "ipa": "/ˈvoʊltɪdʒ/",
+        "answers": [
+         "напряжение"
+        ]
+       },
+       {
+        "en": "current",
+        "ipa": "/ˈkɜːrənt/",
+        "answers": [
+         "ток",
+         "сила тока"
+        ]
+       },
+       {
+        "en": "ground",
+        "ipa": "/ɡraʊnd/",
+        "answers": [
+         "заземление",
+         "земля"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "circuit breaker",
+        "ipa": "/ˈsɜːrkɪt ˈbreɪkər/",
+        "answers": [
+         "автоматический выключатель",
+         "автомат"
+        ]
+       },
+       {
+        "en": "junction box",
+        "ipa": "/ˈdʒʌŋkʃən bɑːks/",
+        "answers": [
+         "распределительная коробка",
+         "соединительная коробка"
+        ]
+       },
+       {
+        "en": "short circuit",
+        "ipa": "/ʃɔːrt ˈsɜːrkɪt/",
+        "answers": [
+         "короткое замыкание"
+        ]
+       },
+       {
+        "en": "overload",
+        "ipa": "/ˌoʊvərˈloʊd/",
+        "answers": [
+         "перегрузка"
+        ]
+       },
+       {
+        "en": "light bulb",
+        "ipa": "/laɪt bʌlb/",
+        "answers": [
+         "лампочка",
+         "лампа"
+        ]
+       },
+       {
+        "en": "plug",
+        "ipa": "/plʌɡ/",
+        "answers": [
+         "вилка",
+         "штепсель"
+        ]
+       },
+       {
+        "en": "extension cord",
+        "ipa": "/ɪkˈstɛnʃən kɔːrd/",
+        "answers": [
+         "удлинитель"
+        ]
+       }
       ]
-     },
-     {
-      "en": "cable",
-      "ipa": "/ˈkeɪbəl/",
-      "answers": [
-       "кабель"
+     ]
+    },
+    {
+     "text": "Lena works in a small factory. Today a big *generator* stops. Her boss calls an electrician. He brings a *multimeter* and checks the *transformer*. He looks at the *circuit* and finds a bad *conductor*. One *terminal* is hot. The *load* is too big, and the *resistance* is high. He uses a *wire stripper* and removes old *insulation*. He puts a new wire in a *conduit*. The factory uses *alternating current*, but a small machine needs *direct current*. He finds the *neutral wire* and connects it. At the end he adds a *surge protector*. Lena says thank you.",
+     "textRu": "Лена работает на маленькой фабрике. Сегодня большой *генератор* останавливается. Её начальник зовёт электрика. Он приносит *мультиметр* и проверяет *трансформатор*. Он смотрит на *цепь* и находит плохой *проводник*. Одна *клемма* горячая. *Нагрузка* слишком большая, а *сопротивление* высокое. Он берёт *стриппер* и снимает старую *изоляцию*. Он кладёт новый провод в *кабель-канал*. Фабрика использует *переменный ток*, но маленькой машине нужен *постоянный ток*. Он находит *нулевой провод* и подключает его. В конце он добавляет *сетевой фильтр*. Лена говорит спасибо.",
+     "levels": [
+      [
+       {
+        "en": "generator",
+        "ipa": "/ˈdʒɛnəreɪtər/",
+        "answers": [
+         "генератор"
+        ]
+       },
+       {
+        "en": "transformer",
+        "ipa": "/trænsˈfɔːrmər/",
+        "answers": [
+         "трансформатор"
+        ]
+       },
+       {
+        "en": "multimeter",
+        "ipa": "/ˈmʌltiˌmiːtər/",
+        "answers": [
+         "мультиметр"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "circuit",
+        "ipa": "/ˈsɜːrkɪt/",
+        "answers": [
+         "цепь",
+         "электрическая цепь",
+         "контур"
+        ]
+       },
+       {
+        "en": "conductor",
+        "ipa": "/kənˈdʌktər/",
+        "answers": [
+         "проводник"
+        ]
+       },
+       {
+        "en": "terminal",
+        "ipa": "/ˈtɜːrmɪnəl/",
+        "answers": [
+         "клемма"
+        ]
+       },
+       {
+        "en": "load",
+        "ipa": "/loʊd/",
+        "answers": [
+         "нагрузка"
+        ]
+       },
+       {
+        "en": "resistance",
+        "ipa": "/rɪˈzɪstəns/",
+        "answers": [
+         "сопротивление"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "insulation",
+        "ipa": "/ˌɪnsəˈleɪʃən/",
+        "answers": [
+         "изоляция"
+        ]
+       },
+       {
+        "en": "wire stripper",
+        "ipa": "/ˈwaɪər ˈstrɪpər/",
+        "answers": [
+         "стриппер",
+         "инструмент для зачистки проводов",
+         "съемник изоляции"
+        ]
+       },
+       {
+        "en": "conduit",
+        "ipa": "/ˈkɑːnduɪt/",
+        "answers": [
+         "кабель-канал",
+         "кабельный канал",
+         "защитная труба",
+         "гофра"
+        ]
+       },
+       {
+        "en": "alternating current",
+        "ipa": "/ˈɔːltərneɪtɪŋ ˈkɜːrənt/",
+        "answers": [
+         "переменный ток"
+        ]
+       },
+       {
+        "en": "direct current",
+        "ipa": "/dəˈrɛkt ˈkɜːrənt/",
+        "answers": [
+         "постоянный ток"
+        ]
+       },
+       {
+        "en": "neutral wire",
+        "ipa": "/ˈnuːtrəl ˈwaɪər/",
+        "answers": [
+         "нулевой провод",
+         "нейтраль",
+         "ноль",
+         "нулевой"
+        ]
+       },
+       {
+        "en": "surge protector",
+        "ipa": "/sɜːrdʒ prəˈtɛktər/",
+        "answers": [
+         "сетевой фильтр",
+         "защита от перенапряжения",
+         "защита от перепадов напряжения"
+        ]
+       }
       ]
-     },
-     {
-      "en": "outlet",
-      "ipa": "/ˈaʊtlɛt/",
-      "answers": [
-       "розетка"
-      ]
-     },
-     {
-      "en": "switch",
-      "ipa": "/swɪtʃ/",
-      "answers": [
-       "выключатель"
-      ]
-     },
-     {
-      "en": "circuit breaker",
-      "ipa": "/ˈsɜːrkɪt ˈbreɪkər/",
-      "answers": [
-       "автоматический выключатель",
-       "автомат"
-      ]
-     },
-     {
-      "en": "fuse",
-      "ipa": "/fjuːz/",
-      "answers": [
-       "предохранитель",
-       "пробка"
-      ]
-     },
-     {
-      "en": "voltage",
-      "ipa": "/ˈvoʊltɪdʒ/",
-      "answers": [
-       "напряжение"
-      ]
-     },
-     {
-      "en": "current",
-      "ipa": "/ˈkɜːrənt/",
-      "answers": [
-       "ток",
-       "сила тока"
-      ]
-     },
-     {
-      "en": "ground",
-      "ipa": "/ɡraʊnd/",
-      "answers": [
-       "заземление",
-       "земля"
-      ]
-     },
-     {
-      "en": "junction box",
-      "ipa": "/ˈdʒʌŋkʃən bɑːks/",
-      "answers": [
-       "распределительная коробка",
-       "соединительная коробка"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "conduit",
-      "ipa": "/ˈkɑːnduɪt/",
-      "answers": [
-       "кабель-канал",
-       "кабельный канал",
-       "защитная труба",
-       "гофра"
-      ]
-     },
-     {
-      "en": "terminal",
-      "ipa": "/ˈtɜːrmɪnəl/",
-      "answers": [
-       "клемма"
-      ]
-     },
-     {
-      "en": "insulation",
-      "ipa": "/ˌɪnsəˈleɪʃən/",
-      "answers": [
-       "изоляция"
-      ]
-     },
-     {
-      "en": "short circuit",
-      "ipa": "/ʃɔːrt ˈsɜːrkɪt/",
-      "answers": [
-       "короткое замыкание"
-      ]
-     },
-     {
-      "en": "overload",
-      "ipa": "/ˌoʊvərˈloʊd/",
-      "answers": [
-       "перегрузка"
-      ]
-     },
-     {
-      "en": "transformer",
-      "ipa": "/trænsˈfɔːrmər/",
-      "answers": [
-       "трансформатор"
-      ]
-     },
-     {
-      "en": "resistance",
-      "ipa": "/rɪˈzɪstəns/",
-      "answers": [
-       "сопротивление"
-      ]
-     },
-     {
-      "en": "load",
-      "ipa": "/loʊd/",
-      "answers": [
-       "нагрузка"
-      ]
-     },
-     {
-      "en": "multimeter",
-      "ipa": "/ˈmʌltiˌmiːtər/",
-      "answers": [
-       "мультиметр"
-      ]
-     },
-     {
-      "en": "wire stripper",
-      "ipa": "/ˈwaɪər ˈstrɪpər/",
-      "answers": [
-       "стриппер",
-       "инструмент для зачистки проводов",
-       "съемник изоляции"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "circuit",
-      "ipa": "/ˈsɜːrkɪt/",
-      "answers": [
-       "цепь",
-       "электрическая цепь",
-       "контур"
-      ]
-     },
-     {
-      "en": "plug",
-      "ipa": "/plʌɡ/",
-      "answers": [
-       "вилка",
-       "штепсель"
-      ]
-     },
-     {
-      "en": "extension cord",
-      "ipa": "/ɪkˈstɛnʃən kɔːrd/",
-      "answers": [
-       "удлинитель"
-      ]
-     },
-     {
-      "en": "light bulb",
-      "ipa": "/laɪt bʌlb/",
-      "answers": [
-       "лампочка",
-       "лампа"
-      ]
-     },
-     {
-      "en": "conductor",
-      "ipa": "/kənˈdʌktər/",
-      "answers": [
-       "проводник"
-      ]
-     },
-     {
-      "en": "alternating current",
-      "ipa": "/ˈɔːltərneɪtɪŋ ˈkɜːrənt/",
-      "answers": [
-       "переменный ток"
-      ]
-     },
-     {
-      "en": "direct current",
-      "ipa": "/dəˈrɛkt ˈkɜːrənt/",
-      "answers": [
-       "постоянный ток"
-      ]
-     },
-     {
-      "en": "generator",
-      "ipa": "/ˈdʒɛnəreɪtər/",
-      "answers": [
-       "генератор"
-      ]
-     },
-     {
-      "en": "surge protector",
-      "ipa": "/sɜːrdʒ prəˈtɛktər/",
-      "answers": [
-       "сетевой фильтр",
-       "защита от перенапряжения",
-       "защита от перепадов напряжения"
-      ]
-     },
-     {
-      "en": "neutral wire",
-      "ipa": "/ˈnuːtrəl ˈwaɪər/",
-      "answers": [
-       "нулевой провод",
-       "нейтраль",
-       "ноль",
-       "нулевой"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "wiring",
-      "ipa": "/ˈwaɪərɪŋ/",
-      "answers": [
-       "проводка",
-       "электропроводка"
-      ]
-     },
-     {
-      "en": "electrical tape",
-      "ipa": "/ɪˈlɛktrɪkəl teɪp/",
-      "answers": [
-       "изолента",
-       "изоляционная лента"
-      ]
-     },
-     {
-      "en": "pliers",
-      "ipa": "/ˈplaɪərz/",
-      "answers": [
-       "плоскогубцы",
-       "пассатижи"
-      ]
-     },
-     {
-      "en": "dimmer",
-      "ipa": "/ˈdɪmər/",
-      "answers": [
-       "диммер",
-       "регулятор яркости"
-      ]
-     },
-     {
-      "en": "voltage tester",
-      "ipa": "/ˈvoʊltɪdʒ ˈtɛstər/",
-      "answers": [
-       "индикатор напряжения",
-       "тестер напряжения",
-       "пробник"
-      ]
-     },
-     {
-      "en": "light socket",
-      "ipa": "/laɪt ˈsɑːkɪt/",
-      "answers": [
-       "патрон",
-       "патрон для лампы"
-      ]
-     },
-     {
-      "en": "phase",
-      "ipa": "/feɪz/",
-      "answers": [
-       "фаза"
-      ]
-     },
-     {
-      "en": "power outage",
-      "ipa": "/ˈpaʊər ˈaʊtɪdʒ/",
-      "answers": [
-       "отключение электричества",
-       "отключение электроэнергии",
-       "перебои с электричеством"
-      ]
-     },
-     {
-      "en": "fuse box",
-      "ipa": "/fjuːz bɑːks/",
-      "answers": [
-       "блок предохранителей",
-       "коробка предохранителей",
-       "щиток с предохранителями"
-      ]
-     },
-     {
-      "en": "smoke detector",
-      "ipa": "/smoʊk dɪˈtɛktər/",
-      "answers": [
-       "датчик дыма",
-       "пожарный датчик",
-       "дымовой датчик"
-      ]
-     }
-    ]
+     ]
+    }
    ]
   },
   {
    "id": "chef",
    "name": "Повар",
    "enName": "Chef",
-   "levels": [
-    [
-     {
-      "en": "knife",
-      "ipa": "/naɪf/",
-      "answers": [
-       "нож"
+   "blocks": [
+    {
+     "text": "Olga is a chef in a small restaurant. Today she makes soup. She takes a *knife* and a *cutting board*. She reads the *recipe* and starts to *chop* onions. Then she puts a big *pot* on the *stove*. She wants to *boil* water and then *simmer* the soup. She adds salt to *season* it. In a *pan* she wants to *fry* some meat. She uses a *whisk* for the sauce and a *ladle* for the soup. The *oven* is hot for the bread. Her helper uses the *grill* for fish. Everybody is hungry.",
+     "textRu": "Ольга — повар в маленьком ресторане. Сегодня она готовит суп. Она берёт *нож* и *разделочную доску*. Она читает *рецепт* и начинает *рубить* лук. Потом она ставит большую *кастрюлю* на *плиту*. Она ставит воду *кипеть*, а потом будет *томить* суп. Она хочет *приправить* его солью. На *сковороде* она будет *жарить* мясо. Она берёт *венчик* для соуса и *половник* для супа. *Духовка* горячая для хлеба. Помощник готовит рыбу на *гриле*. Все голодны.",
+     "levels": [
+      [
+       {
+        "en": "knife",
+        "ipa": "/naɪf/",
+        "answers": [
+         "нож"
+        ]
+       },
+       {
+        "en": "pan",
+        "ipa": "/pæn/",
+        "answers": [
+         "сковорода",
+         "сковородка"
+        ]
+       },
+       {
+        "en": "pot",
+        "ipa": "/pɑːt/",
+        "answers": [
+         "кастрюля"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "oven",
+        "ipa": "/ˈʌvən/",
+        "answers": [
+         "духовка",
+         "печь"
+        ]
+       },
+       {
+        "en": "stove",
+        "ipa": "/stoʊv/",
+        "answers": [
+         "плита"
+        ]
+       },
+       {
+        "en": "whisk",
+        "ipa": "/wɪsk/",
+        "answers": [
+         "венчик"
+        ]
+       },
+       {
+        "en": "ladle",
+        "ipa": "/ˈleɪdəl/",
+        "answers": [
+         "половник"
+        ]
+       },
+       {
+        "en": "grill",
+        "ipa": "/ɡrɪl/",
+        "answers": [
+         "гриль"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "cutting board",
+        "ipa": "/ˈkʌtɪŋ bɔːrd/",
+        "answers": [
+         "разделочная доска",
+         "доска"
+        ]
+       },
+       {
+        "en": "recipe",
+        "ipa": "/ˈrɛsəpi/",
+        "answers": [
+         "рецепт"
+        ]
+       },
+       {
+        "en": "chop",
+        "ipa": "/tʃɑːp/",
+        "answers": [
+         "рубить",
+         "нарезать",
+         "порубить"
+        ]
+       },
+       {
+        "en": "boil",
+        "ipa": "/bɔɪl/",
+        "answers": [
+         "кипятить",
+         "варить",
+         "кипеть"
+        ]
+       },
+       {
+        "en": "simmer",
+        "ipa": "/ˈsɪmər/",
+        "answers": [
+         "томить",
+         "варить на медленном огне",
+         "кипятить на медленном огне"
+        ]
+       },
+       {
+        "en": "season",
+        "ipa": "/ˈsiːzən/",
+        "answers": [
+         "приправлять",
+         "приправить",
+         "солить"
+        ]
+       },
+       {
+        "en": "fry",
+        "ipa": "/fraɪ/",
+        "answers": [
+         "жарить",
+         "обжаривать",
+         "пожарить"
+        ]
+       }
       ]
-     },
-     {
-      "en": "pan",
-      "ipa": "/pæn/",
-      "answers": [
-       "сковорода",
-       "сковородка"
+     ]
+    },
+    {
+     "text": "Max is learning to cook. Today the class makes bread. First he makes the *dough* and starts to *knead* it. Then he will *roast* a chicken. For the soup he needs *broth*. His teacher gives him every *ingredient*. Max learns to *dice* a carrot and to *marinate* meat. A good chef will *garnish* the plate. He wants to *sauté* mushrooms. He has to *blanch* the beans first. Then he makes a thin *batter* for fish. He cuts the *fillet* with care. He must *peel* a potato and *grate* cheese. The vegetables cook in *steam*. Max is proud of his work.",
+     "textRu": "Макс учится готовить. Сегодня на занятии они делают хлеб. Сначала он делает *тесто* и начинает его *месить*. Потом он будет *запекать* курицу. Для супа нужен *бульон*. Учитель даёт ему каждый *ингредиент*. Макс учится *нарезать кубиками* морковь и *мариновать* мясо. Хороший повар будет *украшать* тарелку. Он хочет *обжарить* грибы. Сначала нужно *бланшировать* фасоль. Потом он делает тонкий *кляр* для рыбы. Он аккуратно режет *филе*. Он должен *чистить* картофель и *тереть* сыр. Овощи готовятся на *пару*. Макс гордится своей работой.",
+     "levels": [
+      [
+       {
+        "en": "dough",
+        "ipa": "/doʊ/",
+        "answers": [
+         "тесто"
+        ]
+       },
+       {
+        "en": "knead",
+        "ipa": "/niːd/",
+        "answers": [
+         "месить",
+         "замесить"
+        ]
+       },
+       {
+        "en": "roast",
+        "ipa": "/roʊst/",
+        "answers": [
+         "запекать",
+         "жарить в духовке",
+         "жарить"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "broth",
+        "ipa": "/brɔːθ/",
+        "answers": [
+         "бульон"
+        ]
+       },
+       {
+        "en": "ingredient",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "answers": [
+         "ингредиент",
+         "продукт",
+         "компонент"
+        ]
+       },
+       {
+        "en": "dice",
+        "ipa": "/daɪs/",
+        "answers": [
+         "нарезать кубиками",
+         "кубики"
+        ]
+       },
+       {
+        "en": "marinate",
+        "ipa": "/ˈmærɪneɪt/",
+        "answers": [
+         "мариновать"
+        ]
+       },
+       {
+        "en": "garnish",
+        "ipa": "/ˈɡɑːrnɪʃ/",
+        "answers": [
+         "украшать",
+         "гарнир",
+         "украшение"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "sauté",
+        "ipa": "/soʊˈteɪ/",
+        "answers": [
+         "обжарить",
+         "пассеровать",
+         "обжаривать"
+        ]
+       },
+       {
+        "en": "blanch",
+        "ipa": "/blæntʃ/",
+        "answers": [
+         "бланшировать",
+         "обдавать кипятком"
+        ]
+       },
+       {
+        "en": "batter",
+        "ipa": "/ˈbætər/",
+        "answers": [
+         "кляр",
+         "жидкое тесто"
+        ]
+       },
+       {
+        "en": "fillet",
+        "ipa": "/fɪˈleɪ/",
+        "answers": [
+         "филе"
+        ]
+       },
+       {
+        "en": "peel",
+        "ipa": "/piːl/",
+        "answers": [
+         "чистить",
+         "очищать",
+         "кожура",
+         "очистки"
+        ]
+       },
+       {
+        "en": "grate",
+        "ipa": "/ɡreɪt/",
+        "answers": [
+         "тереть",
+         "натирать",
+         "потереть"
+        ]
+       },
+       {
+        "en": "steam",
+        "ipa": "/stiːm/",
+        "answers": [
+         "пар",
+         "готовить на пару",
+         "парить"
+        ]
+       }
       ]
-     },
-     {
-      "en": "pot",
-      "ipa": "/pɑːt/",
-      "answers": [
-       "кастрюля"
-      ]
-     },
-     {
-      "en": "oven",
-      "ipa": "/ˈʌvən/",
-      "answers": [
-       "духовка",
-       "печь"
-      ]
-     },
-     {
-      "en": "stove",
-      "ipa": "/stoʊv/",
-      "answers": [
-       "плита"
-      ]
-     },
-     {
-      "en": "whisk",
-      "ipa": "/wɪsk/",
-      "answers": [
-       "венчик"
-      ]
-     },
-     {
-      "en": "ladle",
-      "ipa": "/ˈleɪdəl/",
-      "answers": [
-       "половник"
-      ]
-     },
-     {
-      "en": "cutting board",
-      "ipa": "/ˈkʌtɪŋ bɔːrd/",
-      "answers": [
-       "разделочная доска",
-       "доска"
-      ]
-     },
-     {
-      "en": "grill",
-      "ipa": "/ɡrɪl/",
-      "answers": [
-       "гриль"
-      ]
-     },
-     {
-      "en": "simmer",
-      "ipa": "/ˈsɪmər/",
-      "answers": [
-       "томить",
-       "варить на медленном огне",
-       "кипятить на медленном огне"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "sauté",
-      "ipa": "/soʊˈteɪ/",
-      "answers": [
-       "обжарить",
-       "пассеровать",
-       "обжаривать"
-      ]
-     },
-     {
-      "en": "dice",
-      "ipa": "/daɪs/",
-      "answers": [
-       "нарезать кубиками",
-       "кубики"
-      ]
-     },
-     {
-      "en": "chop",
-      "ipa": "/tʃɑːp/",
-      "answers": [
-       "рубить",
-       "нарезать",
-       "порубить"
-      ]
-     },
-     {
-      "en": "marinate",
-      "ipa": "/ˈmærɪneɪt/",
-      "answers": [
-       "мариновать"
-      ]
-     },
-     {
-      "en": "season",
-      "ipa": "/ˈsiːzən/",
-      "answers": [
-       "приправлять",
-       "приправить",
-       "солить"
-      ]
-     },
-     {
-      "en": "garnish",
-      "ipa": "/ˈɡɑːrnɪʃ/",
-      "answers": [
-       "украшать",
-       "гарнир",
-       "украшение"
-      ]
-     },
-     {
-      "en": "blanch",
-      "ipa": "/blæntʃ/",
-      "answers": [
-       "бланшировать",
-       "обдавать кипятком"
-      ]
-     },
-     {
-      "en": "knead",
-      "ipa": "/niːd/",
-      "answers": [
-       "месить",
-       "замесить"
-      ]
-     },
-     {
-      "en": "roast",
-      "ipa": "/roʊst/",
-      "answers": [
-       "запекать",
-       "жарить в духовке",
-       "жарить"
-      ]
-     },
-     {
-      "en": "broth",
-      "ipa": "/brɔːθ/",
-      "answers": [
-       "бульон"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "ingredient",
-      "ipa": "/ɪnˈɡriːdiənt/",
-      "answers": [
-       "ингредиент",
-       "продукт",
-       "компонент"
-      ]
-     },
-     {
-      "en": "recipe",
-      "ipa": "/ˈrɛsəpi/",
-      "answers": [
-       "рецепт"
-      ]
-     },
-     {
-      "en": "dough",
-      "ipa": "/doʊ/",
-      "answers": [
-       "тесто"
-      ]
-     },
-     {
-      "en": "batter",
-      "ipa": "/ˈbætər/",
-      "answers": [
-       "кляр",
-       "жидкое тесто"
-      ]
-     },
-     {
-      "en": "fillet",
-      "ipa": "/fɪˈleɪ/",
-      "answers": [
-       "филе"
-      ]
-     },
-     {
-      "en": "peel",
-      "ipa": "/piːl/",
-      "answers": [
-       "чистить",
-       "очищать",
-       "кожура",
-       "очистки"
-      ]
-     },
-     {
-      "en": "grate",
-      "ipa": "/ɡreɪt/",
-      "answers": [
-       "тереть",
-       "натирать",
-       "потереть"
-      ]
-     },
-     {
-      "en": "boil",
-      "ipa": "/bɔɪl/",
-      "answers": [
-       "кипятить",
-       "варить",
-       "кипеть"
-      ]
-     },
-     {
-      "en": "fry",
-      "ipa": "/fraɪ/",
-      "answers": [
-       "жарить",
-       "обжаривать",
-       "пожарить"
-      ]
-     },
-     {
-      "en": "steam",
-      "ipa": "/stiːm/",
-      "answers": [
-       "пар",
-       "готовить на пару",
-       "парить"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "sous chef",
-      "ipa": "/ˈsuː ʃɛf/",
-      "answers": [
-       "су-шеф",
-       "су шеф",
-       "помощник шеф-повара"
-      ]
-     },
-     {
-      "en": "menu",
-      "ipa": "/ˈmɛnjuː/",
-      "answers": [
-       "меню"
-      ]
-     },
-     {
-      "en": "appetizer",
-      "ipa": "/ˈæpɪtaɪzər/",
-      "answers": [
-       "закуска"
-      ]
-     },
-     {
-      "en": "main course",
-      "ipa": "/meɪn kɔːrs/",
-      "answers": [
-       "основное блюдо",
-       "горячее",
-       "главное блюдо"
-      ]
-     },
-     {
-      "en": "dessert",
-      "ipa": "/dɪˈzɜːrt/",
-      "answers": [
-       "десерт"
-      ]
-     },
-     {
-      "en": "side dish",
-      "ipa": "/saɪd dɪʃ/",
-      "answers": [
-       "гарнир"
-      ]
-     },
-     {
-      "en": "leftovers",
-      "ipa": "/ˈlɛftoʊvərz/",
-      "answers": [
-       "остатки",
-       "остатки еды"
-      ]
-     },
-     {
-      "en": "mince",
-      "ipa": "/mɪns/",
-      "answers": [
-       "измельчать",
-       "фарш",
-       "мелко рубить"
-      ]
-     },
-     {
-      "en": "skewer",
-      "ipa": "/ˈskjuːər/",
-      "answers": [
-       "шампур",
-       "шпажка"
-      ]
-     },
-     {
-      "en": "deglaze",
-      "ipa": "/diːˈɡleɪz/",
-      "answers": [
-       "деглазировать",
-       "деглазация"
-      ]
-     }
-    ]
+     ]
+    }
    ]
   },
   {
    "id": "doctor",
    "name": "Врач",
    "enName": "Doctor",
-   "levels": [
-    [
-     {
-      "en": "patient",
-      "ipa": "/ˈpeɪʃənt/",
-      "answers": [
-       "пациент",
-       "больной"
+   "blocks": [
+    {
+     "text": "A *patient* comes to a small *clinic*. He has a *fever* and feels bad. A *nurse* takes his *pulse* and checks his *blood pressure*. She uses a *thermometer*. The doctor listens with a *stethoscope*. He asks about every *symptom*. Then he makes a *diagnosis*. The man says he has an *allergy* to one medicine, so the doctor chooses another. The patient needs an *injection*, and the nurse takes a *syringe*. The doctor writes a *prescription*. At night the man feels worse. His wife calls an *ambulance*.",
+     "textRu": "*Пациент* приходит в небольшую *клинику*. У него *жар*, и ему плохо. *Медсестра* проверяет его *пульс* и *давление*. Она берёт *градусник*. Врач слушает его *стетоскопом*. Он спрашивает про каждый *симптом*. Потом он ставит *диагноз*. Мужчина говорит, что у него *аллергия* на одно лекарство, и врач выбирает другое. Пациенту нужна *инъекция*, и медсестра берёт *шприц*. Врач пишет *рецепт*. Ночью мужчине становится хуже. Его жена вызывает *скорую помощь*.",
+     "levels": [
+      [
+       {
+        "en": "patient",
+        "ipa": "/ˈpeɪʃənt/",
+        "answers": [
+         "пациент",
+         "больной"
+        ]
+       },
+       {
+        "en": "nurse",
+        "ipa": "/nɜːrs/",
+        "answers": [
+         "медсестра",
+         "медбрат"
+        ]
+       },
+       {
+        "en": "fever",
+        "ipa": "/ˈfiːvər/",
+        "answers": [
+         "жар",
+         "лихорадка",
+         "температура"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "symptom",
+        "ipa": "/ˈsɪmptəm/",
+        "answers": [
+         "симптом"
+        ]
+       },
+       {
+        "en": "diagnosis",
+        "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+        "answers": [
+         "диагноз"
+        ]
+       },
+       {
+        "en": "pulse",
+        "ipa": "/pʌls/",
+        "answers": [
+         "пульс"
+        ]
+       },
+       {
+        "en": "blood pressure",
+        "ipa": "/blʌd ˈprɛʃər/",
+        "answers": [
+         "давление",
+         "кровяное давление",
+         "артериальное давление"
+        ]
+       },
+       {
+        "en": "injection",
+        "ipa": "/ɪnˈdʒɛkʃən/",
+        "answers": [
+         "инъекция",
+         "укол"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "prescription",
+        "ipa": "/prɪˈskrɪpʃən/",
+        "answers": [
+         "рецепт"
+        ]
+       },
+       {
+        "en": "stethoscope",
+        "ipa": "/ˈstɛθəskoʊp/",
+        "answers": [
+         "стетоскоп",
+         "фонендоскоп"
+        ]
+       },
+       {
+        "en": "thermometer",
+        "ipa": "/θərˈmɑːmɪtər/",
+        "answers": [
+         "термометр",
+         "градусник"
+        ]
+       },
+       {
+        "en": "syringe",
+        "ipa": "/sɪˈrɪndʒ/",
+        "answers": [
+         "шприц"
+        ]
+       },
+       {
+        "en": "ambulance",
+        "ipa": "/ˈæmbjələns/",
+        "answers": [
+         "скорая помощь",
+         "скорая",
+         "машина скорой помощи"
+        ]
+       },
+       {
+        "en": "clinic",
+        "ipa": "/ˈklɪnɪk/",
+        "answers": [
+         "клиника",
+         "поликлиника"
+        ]
+       },
+       {
+        "en": "allergy",
+        "ipa": "/ˈælərdʒi/",
+        "answers": [
+         "аллергия"
+        ]
+       }
       ]
-     },
-     {
-      "en": "nurse",
-      "ipa": "/nɜːrs/",
-      "answers": [
-       "медсестра",
-       "медбрат"
+     ]
+    },
+    {
+     "text": "A boy falls from his bike. He has a *wound* on his knee and a *fracture* in his arm. His mother brings him to the *emergency room*. A doctor takes an *X-ray*. A *surgeon* comes to see the arm. The boy gets *anesthesia* and has *surgery*. After that he gets a *cast*. The doctor closes the knee with *stitches* and puts on a *bandage*. The boy takes a small *dose* of medicine. He also gets a *vaccine* and a *blood test*. Then he goes to the *ward* and sleeps. Two days later the doctor signs his *discharge*. The boy goes home with his mother.",
+     "textRu": "Мальчик падает с велосипеда. У него *рана* на колене и *перелом* руки. Мама везёт его в *приёмный покой*. Врач делает *рентген*. К мальчику приходит *хирург*. Мальчик получает *наркоз*, и ему делают *операцию*. После этого ему накладывают *гипс*. Врач накладывает на колено *швы* и *повязку*. Мальчик принимает маленькую *дозу* лекарства. Ему также делают *прививку* и *анализ крови*. Потом он идёт в *палату* и спит. Через два дня врач подписывает *выписку*. Мальчик едет домой с мамой.",
+     "levels": [
+      [
+       {
+        "en": "wound",
+        "ipa": "/wuːnd/",
+        "answers": [
+         "рана"
+        ]
+       },
+       {
+        "en": "bandage",
+        "ipa": "/ˈbændɪdʒ/",
+        "answers": [
+         "бинт",
+         "повязка"
+        ]
+       },
+       {
+        "en": "vaccine",
+        "ipa": "/vækˈsiːn/",
+        "answers": [
+         "вакцина",
+         "прививка"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "fracture",
+        "ipa": "/ˈfræktʃər/",
+        "answers": [
+         "перелом"
+        ]
+       },
+       {
+        "en": "X-ray",
+        "ipa": "/ˈɛks reɪ/",
+        "answers": [
+         "рентген",
+         "рентгеновский снимок"
+        ]
+       },
+       {
+        "en": "cast",
+        "ipa": "/kæst/",
+        "answers": [
+         "гипс"
+        ]
+       },
+       {
+        "en": "surgeon",
+        "ipa": "/ˈsɜːrdʒən/",
+        "answers": [
+         "хирург"
+        ]
+       },
+       {
+        "en": "anesthesia",
+        "ipa": "/ˌænəsˈθiːʒə/",
+        "answers": [
+         "анестезия",
+         "наркоз"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "surgery",
+        "ipa": "/ˈsɜːrdʒəri/",
+        "answers": [
+         "операция",
+         "хирургия"
+        ]
+       },
+       {
+        "en": "stitches",
+        "ipa": "/ˈstɪtʃɪz/",
+        "answers": [
+         "швы",
+         "стежки"
+        ]
+       },
+       {
+        "en": "dose",
+        "ipa": "/doʊs/",
+        "answers": [
+         "доза",
+         "дозировка"
+        ]
+       },
+       {
+        "en": "ward",
+        "ipa": "/wɔːrd/",
+        "answers": [
+         "палата"
+        ]
+       },
+       {
+        "en": "discharge",
+        "ipa": "/ˈdɪstʃɑːrdʒ/",
+        "answers": [
+         "выписка",
+         "выписывать"
+        ]
+       },
+       {
+        "en": "blood test",
+        "ipa": "/blʌd tɛst/",
+        "answers": [
+         "анализ крови"
+        ]
+       },
+       {
+        "en": "emergency room",
+        "ipa": "/ɪˈmɜːrdʒənsi ruːm/",
+        "answers": [
+         "приемный покой",
+         "отделение неотложной помощи",
+         "неотложка"
+        ]
+       }
       ]
-     },
-     {
-      "en": "surgery",
-      "ipa": "/ˈsɜːrdʒəri/",
-      "answers": [
-       "операция",
-       "хирургия"
-      ]
-     },
-     {
-      "en": "prescription",
-      "ipa": "/prɪˈskrɪpʃən/",
-      "answers": [
-       "рецепт"
-      ]
-     },
-     {
-      "en": "symptom",
-      "ipa": "/ˈsɪmptəm/",
-      "answers": [
-       "симптом"
-      ]
-     },
-     {
-      "en": "diagnosis",
-      "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
-      "answers": [
-       "диагноз"
-      ]
-     },
-     {
-      "en": "fever",
-      "ipa": "/ˈfiːvər/",
-      "answers": [
-       "жар",
-       "лихорадка",
-       "температура"
-      ]
-     },
-     {
-      "en": "blood pressure",
-      "ipa": "/blʌd ˈprɛʃər/",
-      "answers": [
-       "давление",
-       "кровяное давление",
-       "артериальное давление"
-      ]
-     },
-     {
-      "en": "pulse",
-      "ipa": "/pʌls/",
-      "answers": [
-       "пульс"
-      ]
-     },
-     {
-      "en": "injection",
-      "ipa": "/ɪnˈdʒɛkʃən/",
-      "answers": [
-       "инъекция",
-       "укол"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "stethoscope",
-      "ipa": "/ˈstɛθəskoʊp/",
-      "answers": [
-       "стетоскоп",
-       "фонендоскоп"
-      ]
-     },
-     {
-      "en": "syringe",
-      "ipa": "/sɪˈrɪndʒ/",
-      "answers": [
-       "шприц"
-      ]
-     },
-     {
-      "en": "ambulance",
-      "ipa": "/ˈæmbjələns/",
-      "answers": [
-       "скорая помощь",
-       "скорая",
-       "машина скорой помощи"
-      ]
-     },
-     {
-      "en": "anesthesia",
-      "ipa": "/ˌænəsˈθiːʒə/",
-      "answers": [
-       "анестезия",
-       "наркоз"
-      ]
-     },
-     {
-      "en": "allergy",
-      "ipa": "/ˈælərdʒi/",
-      "answers": [
-       "аллергия"
-      ]
-     },
-     {
-      "en": "wound",
-      "ipa": "/wuːnd/",
-      "answers": [
-       "рана"
-      ]
-     },
-     {
-      "en": "fracture",
-      "ipa": "/ˈfræktʃər/",
-      "answers": [
-       "перелом"
-      ]
-     },
-     {
-      "en": "dose",
-      "ipa": "/doʊs/",
-      "answers": [
-       "доза",
-       "дозировка"
-      ]
-     },
-     {
-      "en": "ward",
-      "ipa": "/wɔːrd/",
-      "answers": [
-       "палата"
-      ]
-     },
-     {
-      "en": "discharge",
-      "ipa": "/ˈdɪstʃɑːrdʒ/",
-      "answers": [
-       "выписка",
-       "выписывать"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "thermometer",
-      "ipa": "/θərˈmɑːmɪtər/",
-      "answers": [
-       "термометр",
-       "градусник"
-      ]
-     },
-     {
-      "en": "bandage",
-      "ipa": "/ˈbændɪdʒ/",
-      "answers": [
-       "бинт",
-       "повязка"
-      ]
-     },
-     {
-      "en": "X-ray",
-      "ipa": "/ˈɛks reɪ/",
-      "answers": [
-       "рентген",
-       "рентгеновский снимок"
-      ]
-     },
-     {
-      "en": "clinic",
-      "ipa": "/ˈklɪnɪk/",
-      "answers": [
-       "клиника",
-       "поликлиника"
-      ]
-     },
-     {
-      "en": "emergency room",
-      "ipa": "/ɪˈmɜːrdʒənsi ruːm/",
-      "answers": [
-       "приемный покой",
-       "отделение неотложной помощи",
-       "неотложка"
-      ]
-     },
-     {
-      "en": "surgeon",
-      "ipa": "/ˈsɜːrdʒən/",
-      "answers": [
-       "хирург"
-      ]
-     },
-     {
-      "en": "vaccine",
-      "ipa": "/vækˈsiːn/",
-      "answers": [
-       "вакцина",
-       "прививка"
-      ]
-     },
-     {
-      "en": "blood test",
-      "ipa": "/blʌd tɛst/",
-      "answers": [
-       "анализ крови"
-      ]
-     },
-     {
-      "en": "cast",
-      "ipa": "/kæst/",
-      "answers": [
-       "гипс"
-      ]
-     },
-     {
-      "en": "stitches",
-      "ipa": "/ˈstɪtʃɪz/",
-      "answers": [
-       "швы",
-       "стежки"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "treatment",
-      "ipa": "/ˈtriːtmənt/",
-      "answers": [
-       "лечение"
-      ]
-     },
-     {
-      "en": "recovery",
-      "ipa": "/rɪˈkʌvəri/",
-      "answers": [
-       "выздоровление",
-       "восстановление"
-      ]
-     },
-     {
-      "en": "infection",
-      "ipa": "/ɪnˈfɛkʃən/",
-      "answers": [
-       "инфекция"
-      ]
-     },
-     {
-      "en": "inflammation",
-      "ipa": "/ˌɪnfləˈmeɪʃən/",
-      "answers": [
-       "воспаление"
-      ]
-     },
-     {
-      "en": "painkiller",
-      "ipa": "/ˈpeɪnˌkɪlər/",
-      "answers": [
-       "обезболивающее",
-       "обезболивающее средство"
-      ]
-     },
-     {
-      "en": "side effect",
-      "ipa": "/saɪd ɪˈfɛkt/",
-      "answers": [
-       "побочный эффект",
-       "побочное действие"
-      ]
-     },
-     {
-      "en": "appointment",
-      "ipa": "/əˈpɔɪntmənt/",
-      "answers": [
-       "прием",
-       "запись на прием",
-       "запись"
-      ]
-     },
-     {
-      "en": "referral",
-      "ipa": "/rɪˈfɜːrəl/",
-      "answers": [
-       "направление"
-      ]
-     },
-     {
-      "en": "heart attack",
-      "ipa": "/hɑːrt əˈtæk/",
-      "answers": [
-       "инфаркт",
-       "сердечный приступ"
-      ]
-     },
-     {
-      "en": "oxygen",
-      "ipa": "/ˈɑːksɪdʒən/",
-      "answers": [
-       "кислород"
-      ]
-     }
-    ]
+     ]
+    }
    ]
   },
   {
    "id": "programmer",
    "name": "Программист",
    "enName": "Programmer",
-   "levels": [
-    [
-     {
-      "en": "bug",
-      "ipa": "/bʌɡ/",
-      "answers": [
-       "баг",
-       "ошибка"
+   "blocks": [
+    {
+     "text": "Nina is a programmer. Today she finds a *bug* in her app. The *server* does not answer. Data is lost in the *database*. She opens the code and sees a *function*. A *variable* has a wrong value. A *loop* never stops. She also checks an *array* with old data. She starts to *debug* the code. Then she runs the *compiler*. She makes a new *branch* and a small *commit*. Her friend helps her to *merge* the code. They save it in the *repository*. At last Nina can *deploy* the app. Users send a *request*, and the app works.",
+     "textRu": "Нина — программист. Сегодня она находит *баг* в своём приложении. *Сервер* не отвечает. Данные теряются в *базе данных*. Она открывает код и видит *функцию*. У *переменной* неверное значение. *Цикл* никогда не останавливается. Она также проверяет *массив* со старыми данными. Она начинает *отлаживать* код. Потом она запускает *компилятор*. Она делает новую *ветку* и маленький *коммит*. Друг помогает ей *слить* код. Они сохраняют его в *репозитории*. В конце Нина может *развернуть* приложение. Пользователи отправляют *запрос*, и приложение работает.",
+     "levels": [
+      [
+       {
+        "en": "bug",
+        "ipa": "/bʌɡ/",
+        "answers": [
+         "баг",
+         "ошибка"
+        ]
+       },
+       {
+        "en": "server",
+        "ipa": "/ˈsɜːrvər/",
+        "answers": [
+         "сервер"
+        ]
+       },
+       {
+        "en": "database",
+        "ipa": "/ˈdeɪtəbeɪs/",
+        "answers": [
+         "база данных",
+         "бд"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "function",
+        "ipa": "/ˈfʌŋkʃən/",
+        "answers": [
+         "функция"
+        ]
+       },
+       {
+        "en": "variable",
+        "ipa": "/ˈvɛriəbəl/",
+        "answers": [
+         "переменная"
+        ]
+       },
+       {
+        "en": "loop",
+        "ipa": "/luːp/",
+        "answers": [
+         "цикл"
+        ]
+       },
+       {
+        "en": "array",
+        "ipa": "/əˈreɪ/",
+        "answers": [
+         "массив"
+        ]
+       },
+       {
+        "en": "debug",
+        "ipa": "/diːˈbʌɡ/",
+        "answers": [
+         "отладка",
+         "отлаживать",
+         "дебаг"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "compiler",
+        "ipa": "/kəmˈpaɪlər/",
+        "answers": [
+         "компилятор"
+        ]
+       },
+       {
+        "en": "branch",
+        "ipa": "/bræntʃ/",
+        "answers": [
+         "ветка"
+        ]
+       },
+       {
+        "en": "commit",
+        "ipa": "/kəˈmɪt/",
+        "answers": [
+         "коммит",
+         "фиксация",
+         "зафиксировать"
+        ]
+       },
+       {
+        "en": "merge",
+        "ipa": "/mɜːrdʒ/",
+        "answers": [
+         "слияние",
+         "слить",
+         "объединить",
+         "мерж"
+        ]
+       },
+       {
+        "en": "repository",
+        "ipa": "/rɪˈpɑːzətɔːri/",
+        "answers": [
+         "репозиторий"
+        ]
+       },
+       {
+        "en": "deploy",
+        "ipa": "/dɪˈplɔɪ/",
+        "answers": [
+         "развертывать",
+         "развернуть",
+         "деплой",
+         "деплоить"
+        ]
+       },
+       {
+        "en": "request",
+        "ipa": "/rɪˈkwɛst/",
+        "answers": [
+         "запрос"
+        ]
+       }
       ]
-     },
-     {
-      "en": "function",
-      "ipa": "/ˈfʌŋkʃən/",
-      "answers": [
-       "функция"
+     ]
+    },
+    {
+     "text": "Oleg learns to write code. First he learns what a *class* is. A *class* makes an *object*. He opens a *library* with ready code. He writes an *algorithm* for a small game. The game saves a name as a *string* and a score as an *integer*. A *boolean* shows if the player wins. He reads the *syntax* rules again and again. Then he uses a *framework* to build a web page. The page talks to an *API* through an *endpoint*. A *cache* makes it fast. One *thread* loads the pictures. An *exception* stops the app one day. Oleg fixes it and sends a *pull request*. His team likes it.",
+     "textRu": "Олег учится писать код. Сначала он узнаёт, что такое *класс*. *Класс* создаёт *объект*. Он открывает *библиотеку* с готовым кодом. Он пишет *алгоритм* для маленькой игры. Игра хранит имя как *строку*, а очки как *целое число*. *Булево значение* показывает, выиграл ли игрок. Он снова и снова читает правила *синтаксиса*. Потом он берёт *фреймворк*, чтобы сделать веб-страницу. Страница говорит с *API* через *эндпоинт*. *Кэш* делает её быстрой. Один *поток* загружает картинки. Однажды *исключение* останавливает приложение. Олег исправляет его и отправляет *пулл реквест*. Команде нравится.",
+     "levels": [
+      [
+       {
+        "en": "class",
+        "ipa": "/klæs/",
+        "answers": [
+         "класс"
+        ]
+       },
+       {
+        "en": "object",
+        "ipa": "/ˈɑːbdʒɛkt/",
+        "answers": [
+         "объект"
+        ]
+       },
+       {
+        "en": "library",
+        "ipa": "/ˈlaɪbrɛri/",
+        "answers": [
+         "библиотека"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "algorithm",
+        "ipa": "/ˈælɡərɪðəm/",
+        "answers": [
+         "алгоритм"
+        ]
+       },
+       {
+        "en": "string",
+        "ipa": "/strɪŋ/",
+        "answers": [
+         "строка"
+        ]
+       },
+       {
+        "en": "integer",
+        "ipa": "/ˈɪntɪdʒər/",
+        "answers": [
+         "целое число",
+         "целое",
+         "integer"
+        ]
+       },
+       {
+        "en": "boolean",
+        "ipa": "/ˈbuːliən/",
+        "answers": [
+         "булево",
+         "булев тип",
+         "логический тип",
+         "логическое значение",
+         "булево значение"
+        ]
+       },
+       {
+        "en": "syntax",
+        "ipa": "/ˈsɪntæks/",
+        "answers": [
+         "синтаксис"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "framework",
+        "ipa": "/ˈfreɪmwɜːrk/",
+        "answers": [
+         "фреймворк"
+        ]
+       },
+       {
+        "en": "API",
+        "ipa": "/ˌeɪ piː ˈaɪ/",
+        "answers": [
+         "api",
+         "апи",
+         "программный интерфейс"
+        ]
+       },
+       {
+        "en": "endpoint",
+        "ipa": "/ˈɛndpɔɪnt/",
+        "answers": [
+         "эндпоинт",
+         "конечная точка"
+        ]
+       },
+       {
+        "en": "cache",
+        "ipa": "/kæʃ/",
+        "answers": [
+         "кэш",
+         "кеш"
+        ]
+       },
+       {
+        "en": "thread",
+        "ipa": "/θrɛd/",
+        "answers": [
+         "поток",
+         "нить"
+        ]
+       },
+       {
+        "en": "exception",
+        "ipa": "/ɪkˈsɛpʃən/",
+        "answers": [
+         "исключение"
+        ]
+       },
+       {
+        "en": "pull request",
+        "ipa": "/pʊl rɪˈkwɛst/",
+        "answers": [
+         "пул реквест",
+         "пулл реквест",
+         "запрос на слияние"
+        ]
+       }
       ]
-     },
-     {
-      "en": "variable",
-      "ipa": "/ˈvɛriəbəl/",
-      "answers": [
-       "переменная"
-      ]
-     },
-     {
-      "en": "loop",
-      "ipa": "/luːp/",
-      "answers": [
-       "цикл"
-      ]
-     },
-     {
-      "en": "array",
-      "ipa": "/əˈreɪ/",
-      "answers": [
-       "массив"
-      ]
-     },
-     {
-      "en": "database",
-      "ipa": "/ˈdeɪtəbeɪs/",
-      "answers": [
-       "база данных",
-       "бд"
-      ]
-     },
-     {
-      "en": "server",
-      "ipa": "/ˈsɜːrvər/",
-      "answers": [
-       "сервер"
-      ]
-     },
-     {
-      "en": "deploy",
-      "ipa": "/dɪˈplɔɪ/",
-      "answers": [
-       "развертывать",
-       "развернуть",
-       "деплой",
-       "деплоить"
-      ]
-     },
-     {
-      "en": "commit",
-      "ipa": "/kəˈmɪt/",
-      "answers": [
-       "коммит",
-       "фиксация",
-       "зафиксировать"
-      ]
-     },
-     {
-      "en": "branch",
-      "ipa": "/bræntʃ/",
-      "answers": [
-       "ветка"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "compiler",
-      "ipa": "/kəmˈpaɪlər/",
-      "answers": [
-       "компилятор"
-      ]
-     },
-     {
-      "en": "framework",
-      "ipa": "/ˈfreɪmwɜːrk/",
-      "answers": [
-       "фреймворк"
-      ]
-     },
-     {
-      "en": "debug",
-      "ipa": "/diːˈbʌɡ/",
-      "answers": [
-       "отладка",
-       "отлаживать",
-       "дебаг"
-      ]
-     },
-     {
-      "en": "repository",
-      "ipa": "/rɪˈpɑːzətɔːri/",
-      "answers": [
-       "репозиторий"
-      ]
-     },
-     {
-      "en": "merge",
-      "ipa": "/mɜːrdʒ/",
-      "answers": [
-       "слияние",
-       "слить",
-       "объединить",
-       "мерж"
-      ]
-     },
-     {
-      "en": "API",
-      "ipa": "/ˌeɪ piː ˈaɪ/",
-      "answers": [
-       "api",
-       "апи",
-       "программный интерфейс"
-      ]
-     },
-     {
-      "en": "endpoint",
-      "ipa": "/ˈɛndpɔɪnt/",
-      "answers": [
-       "эндпоинт",
-       "конечная точка"
-      ]
-     },
-     {
-      "en": "request",
-      "ipa": "/rɪˈkwɛst/",
-      "answers": [
-       "запрос"
-      ]
-     },
-     {
-      "en": "cache",
-      "ipa": "/kæʃ/",
-      "answers": [
-       "кэш",
-       "кеш"
-      ]
-     },
-     {
-      "en": "thread",
-      "ipa": "/θrɛd/",
-      "answers": [
-       "поток",
-       "нить"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "algorithm",
-      "ipa": "/ˈælɡərɪðəm/",
-      "answers": [
-       "алгоритм"
-      ]
-     },
-     {
-      "en": "string",
-      "ipa": "/strɪŋ/",
-      "answers": [
-       "строка"
-      ]
-     },
-     {
-      "en": "integer",
-      "ipa": "/ˈɪntɪdʒər/",
-      "answers": [
-       "целое число",
-       "целое",
-       "integer"
-      ]
-     },
-     {
-      "en": "boolean",
-      "ipa": "/ˈbuːliən/",
-      "answers": [
-       "булево",
-       "булев тип",
-       "логический тип",
-       "логическое значение",
-       "булево значение"
-      ]
-     },
-     {
-      "en": "class",
-      "ipa": "/klæs/",
-      "answers": [
-       "класс"
-      ]
-     },
-     {
-      "en": "object",
-      "ipa": "/ˈɑːbdʒɛkt/",
-      "answers": [
-       "объект"
-      ]
-     },
-     {
-      "en": "library",
-      "ipa": "/ˈlaɪbrɛri/",
-      "answers": [
-       "библиотека"
-      ]
-     },
-     {
-      "en": "syntax",
-      "ipa": "/ˈsɪntæks/",
-      "answers": [
-       "синтаксис"
-      ]
-     },
-     {
-      "en": "exception",
-      "ipa": "/ɪkˈsɛpʃən/",
-      "answers": [
-       "исключение"
-      ]
-     },
-     {
-      "en": "pull request",
-      "ipa": "/pʊl rɪˈkwɛst/",
-      "answers": [
-       "пул реквест",
-       "пулл реквест",
-       "запрос на слияние"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "frontend",
-      "ipa": "/ˈfrʌnt ɛnd/",
-      "answers": [
-       "фронтенд",
-       "фронт",
-       "клиентская часть"
-      ]
-     },
-     {
-      "en": "backend",
-      "ipa": "/ˈbæk ɛnd/",
-      "answers": [
-       "бэкенд",
-       "бекенд",
-       "серверная часть"
-      ]
-     },
-     {
-      "en": "authentication",
-      "ipa": "/ɔːˌθɛntɪˈkeɪʃən/",
-      "answers": [
-       "аутентификация",
-       "авторизация",
-       "проверка подлинности"
-      ]
-     },
-     {
-      "en": "encryption",
-      "ipa": "/ɪnˈkrɪpʃən/",
-      "answers": [
-       "шифрование"
-      ]
-     },
-     {
-      "en": "token",
-      "ipa": "/ˈtoʊkən/",
-      "answers": [
-       "токен"
-      ]
-     },
-     {
-      "en": "dependency",
-      "ipa": "/dɪˈpɛndənsi/",
-      "answers": [
-       "зависимость"
-      ]
-     },
-     {
-      "en": "pipeline",
-      "ipa": "/ˈpaɪplaɪn/",
-      "answers": [
-       "конвейер",
-       "пайплайн"
-      ]
-     },
-     {
-      "en": "container",
-      "ipa": "/kənˈteɪnər/",
-      "answers": [
-       "контейнер"
-      ]
-     },
-     {
-      "en": "refactoring",
-      "ipa": "/ˌriːˈfæktərɪŋ/",
-      "answers": [
-       "рефакторинг",
-       "рефакторить"
-      ]
-     },
-     {
-      "en": "scalability",
-      "ipa": "/ˌskeɪləˈbɪləti/",
-      "answers": [
-       "масштабируемость"
-      ]
-     }
-    ]
+     ]
+    }
    ]
   },
   {
    "id": "builder",
    "name": "Строитель",
    "enName": "Builder",
-   "levels": [
-    [
-     {
-      "en": "brick",
-      "ipa": "/brɪk/",
-      "answers": [
-       "кирпич"
+   "blocks": [
+    {
+     "text": "Ivan is a builder. Today his crew starts a new house. He reads the *blueprint* and puts on his *helmet*. A *crane* brings the first load. The workers dig with a *shovel* and make the *foundation*. They mix *cement* and pour *concrete*. A man carries sand in a *wheelbarrow*. Ivan lays every *brick* with a *trowel*. He knocks with a *hammer*. Slowly the *wall* grows. They put up *scaffolding* and take a *ladder*. At last they build the *roof*. The house is ready.",
+     "textRu": "Иван — строитель. Сегодня его бригада начинает новый дом. Он читает *чертёж* и надевает *каску*. *Кран* привозит первый груз. Рабочие копают *лопатой* и делают *фундамент*. Они смешивают *цемент* и льют *бетон*. Один человек возит песок на *тачке*. Иван кладёт каждый *кирпич* *мастерком*. Он стучит *молотком*. Медленно растёт *стена*. Они ставят *строительные леса* и берут *лестницу*. Наконец они строят *крышу*. Дом готов.",
+     "levels": [
+      [
+       {
+        "en": "brick",
+        "ipa": "/brɪk/",
+        "answers": [
+         "кирпич"
+        ]
+       },
+       {
+        "en": "wall",
+        "ipa": "/wɔːl/",
+        "answers": [
+         "стена"
+        ]
+       },
+       {
+        "en": "roof",
+        "ipa": "/ruːf/",
+        "answers": [
+         "крыша"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "cement",
+        "ipa": "/sɪˈmɛnt/",
+        "answers": [
+         "цемент"
+        ]
+       },
+       {
+        "en": "concrete",
+        "ipa": "/ˈkɑːnkriːt/",
+        "answers": [
+         "бетон"
+        ]
+       },
+       {
+        "en": "foundation",
+        "ipa": "/faʊnˈdeɪʃən/",
+        "answers": [
+         "фундамент"
+        ]
+       },
+       {
+        "en": "shovel",
+        "ipa": "/ˈʃʌvəl/",
+        "answers": [
+         "лопата"
+        ]
+       },
+       {
+        "en": "hammer",
+        "ipa": "/ˈhæmər/",
+        "answers": [
+         "молоток"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "ladder",
+        "ipa": "/ˈlædər/",
+        "answers": [
+         "лестница",
+         "стремянка"
+        ]
+       },
+       {
+        "en": "scaffolding",
+        "ipa": "/ˈskæfəldɪŋ/",
+        "answers": [
+         "строительные леса",
+         "леса"
+        ]
+       },
+       {
+        "en": "helmet",
+        "ipa": "/ˈhɛlmɪt/",
+        "answers": [
+         "каска",
+         "шлем"
+        ]
+       },
+       {
+        "en": "blueprint",
+        "ipa": "/ˈbluːprɪnt/",
+        "answers": [
+         "чертеж",
+         "план"
+        ]
+       },
+       {
+        "en": "crane",
+        "ipa": "/kreɪn/",
+        "answers": [
+         "кран",
+         "подъемный кран"
+        ]
+       },
+       {
+        "en": "wheelbarrow",
+        "ipa": "/ˈwiːlˌbæroʊ/",
+        "answers": [
+         "тачка"
+        ]
+       },
+       {
+        "en": "trowel",
+        "ipa": "/ˈtraʊəl/",
+        "answers": [
+         "мастерок",
+         "кельма"
+        ]
+       }
       ]
-     },
-     {
-      "en": "cement",
-      "ipa": "/sɪˈmɛnt/",
-      "answers": [
-       "цемент"
+     ]
+    },
+    {
+     "text": "Katya buys an old house and wants to fix it. A builder helps her. First he checks the *floor* with a *level*. He puts a *nail* in the old wood and turns a *screw*. He uses a *drill* for a hole in the wall. In the bathroom he puts a new *tile*. Then he works on the *ceiling* and puts *paint* on it. A new *frame* holds the window. A strong *beam* holds the roof. He covers the wall with *plaster* and puts *insulation* inside. In the yard, an *excavator* moves *sand* and *gravel*. The old house looks new.",
+     "textRu": "Катя покупает старый дом и хочет его починить. Ей помогает строитель. Сначала он проверяет *пол* *уровнем*. Он вбивает *гвоздь* в старое дерево и закручивает *шуруп*. Он берёт *дрель* для отверстия в стене. В ванной он кладёт новую *плитку*. Потом он работает над *потолком* и наносит *краску*. Новая *рама* держит окно. Крепкая *балка* держит крышу. Он покрывает стену *штукатуркой* и кладёт внутрь *утеплитель*. Во дворе *экскаватор* двигает *песок* и *гравий*. Старый дом выглядит как новый.",
+     "levels": [
+      [
+       {
+        "en": "nail",
+        "ipa": "/neɪl/",
+        "answers": [
+         "гвоздь"
+        ]
+       },
+       {
+        "en": "screw",
+        "ipa": "/skruː/",
+        "answers": [
+         "шуруп",
+         "винт",
+         "саморез"
+        ]
+       },
+       {
+        "en": "floor",
+        "ipa": "/flɔːr/",
+        "answers": [
+         "пол"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "ceiling",
+        "ipa": "/ˈsiːlɪŋ/",
+        "answers": [
+         "потолок"
+        ]
+       },
+       {
+        "en": "paint",
+        "ipa": "/peɪnt/",
+        "answers": [
+         "краска",
+         "красить"
+        ]
+       },
+       {
+        "en": "drill",
+        "ipa": "/drɪl/",
+        "answers": [
+         "дрель",
+         "сверло",
+         "сверлить"
+        ]
+       },
+       {
+        "en": "level",
+        "ipa": "/ˈlɛvəl/",
+        "answers": [
+         "уровень"
+        ]
+       },
+       {
+        "en": "tile",
+        "ipa": "/taɪl/",
+        "answers": [
+         "плитка",
+         "кафель"
+        ]
+       }
+      ],
+      [
+       {
+        "en": "frame",
+        "ipa": "/freɪm/",
+        "answers": [
+         "каркас",
+         "рама"
+        ]
+       },
+       {
+        "en": "beam",
+        "ipa": "/biːm/",
+        "answers": [
+         "балка"
+        ]
+       },
+       {
+        "en": "plaster",
+        "ipa": "/ˈplæstər/",
+        "answers": [
+         "штукатурка",
+         "гипс"
+        ]
+       },
+       {
+        "en": "insulation",
+        "ipa": "/ˌɪnsəˈleɪʃən/",
+        "answers": [
+         "утеплитель",
+         "изоляция",
+         "утепление"
+        ]
+       },
+       {
+        "en": "sand",
+        "ipa": "/sænd/",
+        "answers": [
+         "песок"
+        ]
+       },
+       {
+        "en": "gravel",
+        "ipa": "/ˈɡrævəl/",
+        "answers": [
+         "гравий",
+         "щебень"
+        ]
+       },
+       {
+        "en": "excavator",
+        "ipa": "/ˈɛkskəveɪtər/",
+        "answers": [
+         "экскаватор"
+        ]
+       }
       ]
-     },
-     {
-      "en": "concrete",
-      "ipa": "/ˈkɑːnkriːt/",
-      "answers": [
-       "бетон"
-      ]
-     },
-     {
-      "en": "foundation",
-      "ipa": "/faʊnˈdeɪʃən/",
-      "answers": [
-       "фундамент"
-      ]
-     },
-     {
-      "en": "wall",
-      "ipa": "/wɔːl/",
-      "answers": [
-       "стена"
-      ]
-     },
-     {
-      "en": "roof",
-      "ipa": "/ruːf/",
-      "answers": [
-       "крыша"
-      ]
-     },
-     {
-      "en": "scaffolding",
-      "ipa": "/ˈskæfəldɪŋ/",
-      "answers": [
-       "строительные леса",
-       "леса"
-      ]
-     },
-     {
-      "en": "shovel",
-      "ipa": "/ˈʃʌvəl/",
-      "answers": [
-       "лопата"
-      ]
-     },
-     {
-      "en": "hammer",
-      "ipa": "/ˈhæmər/",
-      "answers": [
-       "молоток"
-      ]
-     },
-     {
-      "en": "ladder",
-      "ipa": "/ˈlædər/",
-      "answers": [
-       "лестница",
-       "стремянка"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "drill",
-      "ipa": "/drɪl/",
-      "answers": [
-       "дрель",
-       "сверло",
-       "сверлить"
-      ]
-     },
-     {
-      "en": "plaster",
-      "ipa": "/ˈplæstər/",
-      "answers": [
-       "штукатурка",
-       "гипс"
-      ]
-     },
-     {
-      "en": "beam",
-      "ipa": "/biːm/",
-      "answers": [
-       "балка"
-      ]
-     },
-     {
-      "en": "blueprint",
-      "ipa": "/ˈbluːprɪnt/",
-      "answers": [
-       "чертеж",
-       "план"
-      ]
-     },
-     {
-      "en": "crane",
-      "ipa": "/kreɪn/",
-      "answers": [
-       "кран",
-       "подъемный кран"
-      ]
-     },
-     {
-      "en": "wheelbarrow",
-      "ipa": "/ˈwiːlˌbæroʊ/",
-      "answers": [
-       "тачка"
-      ]
-     },
-     {
-      "en": "trowel",
-      "ipa": "/ˈtraʊəl/",
-      "answers": [
-       "мастерок",
-       "кельма"
-      ]
-     },
-     {
-      "en": "helmet",
-      "ipa": "/ˈhɛlmɪt/",
-      "answers": [
-       "каска",
-       "шлем"
-      ]
-     },
-     {
-      "en": "tile",
-      "ipa": "/taɪl/",
-      "answers": [
-       "плитка",
-       "кафель"
-      ]
-     },
-     {
-      "en": "level",
-      "ipa": "/ˈlɛvəl/",
-      "answers": [
-       "уровень"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "nail",
-      "ipa": "/neɪl/",
-      "answers": [
-       "гвоздь"
-      ]
-     },
-     {
-      "en": "screw",
-      "ipa": "/skruː/",
-      "answers": [
-       "шуруп",
-       "винт",
-       "саморез"
-      ]
-     },
-     {
-      "en": "paint",
-      "ipa": "/peɪnt/",
-      "answers": [
-       "краска",
-       "красить"
-      ]
-     },
-     {
-      "en": "ceiling",
-      "ipa": "/ˈsiːlɪŋ/",
-      "answers": [
-       "потолок"
-      ]
-     },
-     {
-      "en": "floor",
-      "ipa": "/flɔːr/",
-      "answers": [
-       "пол"
-      ]
-     },
-     {
-      "en": "frame",
-      "ipa": "/freɪm/",
-      "answers": [
-       "каркас",
-       "рама"
-      ]
-     },
-     {
-      "en": "insulation",
-      "ipa": "/ˌɪnsəˈleɪʃən/",
-      "answers": [
-       "утеплитель",
-       "изоляция",
-       "утепление"
-      ]
-     },
-     {
-      "en": "sand",
-      "ipa": "/sænd/",
-      "answers": [
-       "песок"
-      ]
-     },
-     {
-      "en": "gravel",
-      "ipa": "/ˈɡrævəl/",
-      "answers": [
-       "гравий",
-       "щебень"
-      ]
-     },
-     {
-      "en": "excavator",
-      "ipa": "/ˈɛkskəveɪtər/",
-      "answers": [
-       "экскаватор"
-      ]
-     }
-    ],
-    [
-     {
-      "en": "mortar",
-      "ipa": "/ˈmɔːrtər/",
-      "answers": [
-       "раствор",
-       "строительный раствор"
-      ]
-     },
-     {
-      "en": "rebar",
-      "ipa": "/ˈriːbɑːr/",
-      "answers": [
-       "арматура"
-      ]
-     },
-     {
-      "en": "crew",
-      "ipa": "/kruː/",
-      "answers": [
-       "бригада",
-       "команда"
-      ]
-     },
-     {
-      "en": "foreman",
-      "ipa": "/ˈfɔːrmən/",
-      "answers": [
-       "прораб",
-       "бригадир"
-      ]
-     },
-     {
-      "en": "permit",
-      "ipa": "/ˈpɜːrmɪt/",
-      "answers": [
-       "разрешение",
-       "разрешение на строительство"
-      ]
-     },
-     {
-      "en": "demolition",
-      "ipa": "/ˌdɛməˈlɪʃən/",
-      "answers": [
-       "снос",
-       "демонтаж"
-      ]
-     },
-     {
-      "en": "renovation",
-      "ipa": "/ˌrɛnəˈveɪʃən/",
-      "answers": [
-       "ремонт",
-       "реконструкция"
-      ]
-     },
-     {
-      "en": "welding",
-      "ipa": "/ˈwɛldɪŋ/",
-      "answers": [
-       "сварка"
-      ]
-     },
-     {
-      "en": "drywall",
-      "ipa": "/ˈdraɪwɔːl/",
-      "answers": [
-       "гипсокартон"
-      ]
-     },
-     {
-      "en": "safety harness",
-      "ipa": "/ˈseɪfti ˈhɑːrnɪs/",
-      "answers": [
-       "страховочная привязь",
-       "страховка",
-       "страховочный пояс",
-       "страховочный ремень"
-      ]
-     }
-    ]
+     ]
+    }
    ]
   }
  ]
